@@ -1,3 +1,8 @@
+>  
+> This article may need adjustment after the improvements in the authentication approach
+>  
+
+## Intent
 The EPC on Steroids spreadsheet where you define catalog structure is technically an external application for a Salesforce CRM application. To enable the loading process from the spreadsheet to a Salesforce organization (where Vlocity Communication is installed), you need to "connect" the spreadsheet and a target Salesforce application. 
 
 At this moment, an EPC on Steroids spreadsheet can be connected to a single Salesforce organization at a time. If you need to be able to push configurations to different Salesforce organizations, you will need to switch between the organizations.
