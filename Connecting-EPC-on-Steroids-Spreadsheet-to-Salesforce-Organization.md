@@ -58,5 +58,5 @@ For reference, an unsuccessful authentication response looks similar to an examp
 
 ## Troubleshooting
 If you are unable to get the successful output from the verification process, consider the following options:
-1. Wait for 10 minutes. Sometimes, the configuration of the Connected App takes effect in Salesforce platform will take up to 10 minutes to take effect
-2. Verify values of credential properties (perhaps you recently changed user password?)
+1. Wait for 10 minutes. Sometimes, the Salesforce platform needs some time to propagate all changes related to the configuration of a new connected application. Take a walk or a coffee and try again in 10 minutes
+2. Verify values of credential properties (check spaces and typos; perhaps you recently changed user password?)
