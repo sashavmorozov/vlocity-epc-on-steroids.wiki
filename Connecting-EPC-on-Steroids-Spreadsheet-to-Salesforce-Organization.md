@@ -12,8 +12,8 @@ At this moment, an EPC on Steroids spreadsheet can be connected to a single Sale
 3. In the _generateAccessToken_ method, provide the following properties:
   * _username_ - the login you use to access your Salesforce organization
   * _password_ - the password for the account above
-  * _customerKey_ - Consumer Key value from the connected application created in Step 1
-  * _customerSecret_ - Consumer Secret value from the connected application created in Step 1
+  * _customerKey_ - Consumer Key value from the _EPC on Steroids_ connected application 
+  * _customerSecret_ - Consumer Secret value from the _EPC on Steroids_ connected application
   * url - use
     * 'https://test.salesforce.com/services/oauth2/token' for a sandbox organization 
     * 'https://login.salesforce.com/services/oauth2/token' for a production organization
