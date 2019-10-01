@@ -7,7 +7,9 @@ Luckily, you can upload only a portion of the configuration and keep the rest re
 1. Navigate to the tab from which you want to upload configuration
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_1.png?raw=true)
 2. Highlight the rows you want to upload
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_2.png)
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_2.png,raw=true)
 3. From the taskbar, choose Load Selected Rows to Vlocity EPC
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_3.png?raw=true)
 4. Once the process is completed, you will see a confirmation message
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_4.png?raw=true)
 
