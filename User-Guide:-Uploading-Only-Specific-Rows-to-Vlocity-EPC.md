@@ -5,6 +5,9 @@ Luckily, you can upload only a portion of the configuration and keep the rest re
 
 ## How To
 1. Navigate to the tab from which you want to upload configuration
+
+***
+
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_1.png?raw=true)
 2. Highlight the rows you want to upload
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_2.png,raw=true)
