@@ -7,15 +7,15 @@ You can always copy the latest and greatest version of the script from the sprea
 ## How To
 1. Navigate to the spreadsheet template (from which you want to copy the automation scripts, e.g. [Vlocity.EPC on Steroids.Offering Catalog Bootstrap](https://docs.google.com/spreadsheets/d/1vlMmztPNrK3lGhY0hp53W4FlEm2fwh_TACOnAwHa7po/edit#gid=334919611))   
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_1.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/updating-spreadsheet-automation-script/step_1.png?raw=true)  
 
 2. From the taskbar, choose _Tools > Script editor_  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_2.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/updating-spreadsheet-automation-script/step_2.png?raw=true)  
 
 3. Copy content of the script to clipboard  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_3.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/updating-spreadsheet-automation-script/step_3.png?raw=true)  
 
 4. Copy the content to the target spreadsheet following similar steps. Save changes  
 
