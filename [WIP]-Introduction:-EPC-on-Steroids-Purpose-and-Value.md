@@ -10,27 +10,32 @@ From project to project, the degree of these problems vary but a standard outcom
 1. Customer perception that a promise to decrease time-to-market is not as simple as it sounds
 2. Inability to reliably accept (test) a solution as there is no accurate definition of the "to be" state
 
-The need for an automation tool that will help to address these concerns was in the air. The EPC on Steroids is aimed to provide easy-to-use catalog design templates and quickly convert the design into the Vlocity EPC configuration. Ultimately we want to have an accurate design of a product catalog at any moment in time and an ability to quickly turn around the changes to the product configuration. This a very noble goal for both pre-sales and professional services. An ability to bootstrap a catalog configuration within minutes is extremely impressive when we demonstrate our ability to act fast. At the same time, the ability to deliver a well-documented and easy-to-maintain solution is a holy long-term grail for our customers.
+Working with the catalog should not be that difficult, mundane and time-consuming. Strap yourselves in, boys, we are here to fix that.
+
+`This a very noble goal for both pre-sales and professional services. An ability to bootstrap a catalog configuration within minutes is extremely impressive when we demonstrate our ability to act fast. At the same time, the ability to deliver a well-documented and easy-to-maintain solution is a holy long-term grail for our customers.`
 
 ## Key Operational Concerns
 
-1. EPC design is often not documented at all; EPC design is considered as a massive overhead
-2. If documented, this done inconsistently between projects, even those primed by the same organization
-3. EPC design quickly becomes out of sync with what is actually implemented
-4. Design to implementation conversion takes substantial time
-5. EPC configuration requires significant preparation effort at the beginning of an implementation process
+1. Catalog design is ofent not properly documented (catalog design is considered as a massive overhead)
+2. If documented, the designs are often inconsistent between projects
+3. If documented, catalog design quickly becomes out of sync with what is actually implemented (gazillion of reasons why this happens but it happens more often than we want to admit)
+4. Catlog design changes takes significant time to be converted to actual implementatation
+5. Initial configuration of the catalog always requires almost titanical effort when starting from scratch. Try not get crazy
 
 ## EPC on Steroids Offering
 
-`xxx`
+How can you make a mundane but necessary things to become a habit? You automate it and make it fun. You make an easy-to-use tool or an easy-to-follow process and reward users with almost instant feedback.
+
+The `EPC on Steroids` is designed to allow users to configure the catalog in Vlocity in a fast and interactive manner, keeping them away from both boredom and anxiety. By minimizing the documentation tax, we intend to make the documentation practice to ntaurally integrate into a standard implementation process.
 
 ## EPC on Steroids Value
 
 1. Promoting consistent EPC design practices by using a predefined template to document the product model design
-2. Ability to collaborate on the design and configuration by team members
-3. Ability to automatically push the product model design, the "to-be" model, to a Salesforce org, the "as-is" model
-4. Lowering the entry level for catalog configuration engineers - reducing the need to understand nuts and bolts of the Vlocity catalog object model and how to configure it
+2. Enabling artifacts sharing between projects, thus promoting configuratin reuse
+3. Ability to collaborate on the design and configuration by team members, in parallel
+4. Ability to automatically push the product model design, the "to-be" model, to a Salesforce org, the "as-is" model
 5. Ability to push the product model design to different Salesforce orgs (note that this is not a replacement for a proper release management process)
-6. The massive improvement in configuration accuracy and turn-around - fewer clicks, shorter time-to-configure
+6. The massive improvement in configuration accuracy and turn-around - fewer clicks, shorter time-to-configure, faster time-to-market
 7. Ability to consistently generate Vlocity codes for product model artifacts (picklists, attributes, offers, categories, etc.)
-8. Ability to leverage other spreadsheet tools, including formulas, conditional formatting, lookups, etc.
+8. Ability to leverage other spreadsheet tools, including formulas, conditional formatting, lookups, macros and scripts, etc.
+9. Provide a shareable catalog configuration design format for customers, partners and 3rd parties
