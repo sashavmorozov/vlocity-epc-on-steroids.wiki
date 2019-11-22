@@ -10,20 +10,20 @@ The installation process consists of the following activities:
 
 ## Prerequisites
 1. Target Salesforce organization is available 
-2. Vlocity Communication application is installed and configured 
-3. A user have access (user record with appropriate permissions, certain administration privileges are needed) to the target Salesforce organization
+2. Vlocity Communication application is installed and appropriately configured 
+3. Admin-level access is available for the person deploying the _EPC on Steroids_
 4. Vlocity DX is installed on the machine from which the installation process is executed
 
-> The _EPC on Steroids_ tool technically can be used with other Vlocity applications as well (e.g. Energy, Insurance), however it was verified with Vlocity Communications only. Feel free to try out the tool with other Vlocity applications and share your experience
-
+> The _EPC on Steroids_ tool technically can be used with other Vlocity applications as well (e.g. Energy, Insurance), however, it was verified with Vlocity Communications only. Feel free to try out the tool with other Vlocity applications and share your experience
+>
 > If you never used Vlocity DX yet, this is a great opportunity to get familiar with the tool 
 
 
 ## Pre-Deployment Steps
 1. Install _Vlocity DX_ on your local machine. You can use [this link](http://vlocity.s3-website-us-east-1.amazonaws.com/electron/index.html) to get the latest Vlocity DX release distributive
-2. Clone the _EPC on Steroids_ repository (https://github.com/sashavmorozov/vlocity-epc-on-steroids) to your local machine using a preferred set of tools. You can even simply download the repository to your local machine from repository web interface
+2. Clone the [EPC on Steroids repository](https://github.com/sashavmorozov/vlocity-epc-on-steroids) to your local machine using a preferred set of tools. You can even simply download the repository to your local machine from repository web interface
 
-## Business Logic Deployment Steps
+## Business Logic Deployment
 1. Configure _Vlocity DX_ to use the cloned repository as `Source` and your Salesforce organization as `Target`
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_1.png?raw=true)
 2. Configure Vlocity DX project to consider 
