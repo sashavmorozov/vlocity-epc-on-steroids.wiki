@@ -27,13 +27,17 @@ The installation process consists of the following activities:
 1. Configure _Vlocity DX_ to use the cloned repository as `Source` and your Salesforce organization as `Target`
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_1.png?raw=true)
 2. Configure Vlocity DX project to consider 
- - VlocityTypesToFetch:
+ - Vlocity types:
     - DataRaptor
     - IntegrationProcedure
- - SalesforceTypesToFetch:
+ - Salesforce types:
     - ApexClass
     - ConnectedApp
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)
+
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_3.png?raw=true)
+
 4. Choose all artifacts in the source and click the `Migrate with Dependencies` button
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)  
 
