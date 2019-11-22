@@ -25,7 +25,7 @@ The installation process consists of the following activities:
 
 ## Business Logic Deployment
 1. Configure _Vlocity DX_ to use the cloned repository as `Source` and your Salesforce organization as `Target`
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_1.png?raw=true)
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_1.png?raw=true)
 2. Configure Vlocity DX project to consider 
  - Vlocity types:
     - DataRaptor
@@ -34,21 +34,21 @@ The installation process consists of the following activities:
     - ApexClass
     - ConnectedApp  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_2.png?raw=true)
 
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)  
 
 4. Choose all artifacts in the source and click the `Migrate with Dependencies` button  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_3.png?raw=true) 
 
 5. Wait while Vlocity DX deploys source artifacts to the target environment. This can take some time  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_3.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_4.png?raw=true)
 
 6. Check that all source artifacts are tagged as `Migrated`  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_4.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_5.png?raw=true)
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
 1. Navigate to the latest version of the _EPC on Steroids_ spreadsheet
