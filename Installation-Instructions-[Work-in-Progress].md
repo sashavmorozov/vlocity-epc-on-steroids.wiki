@@ -36,16 +36,20 @@ The installation process consists of the following activities:
 
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)
 
-3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)
+3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)  
+
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_3.png?raw=true)
 
-4. Choose all artifacts in the source and click the `Migrate with Dependencies` button
+4. Choose all artifacts in the source and click the `Migrate with Dependencies` button  
+
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)  
 
-5. Wait while Vlocity DX deploys source artifacts to the target environment. This can take some time
+5. Wait while Vlocity DX deploys source artifacts to the target environment. This can take some time  
+
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_3.png?raw=true)  
 
-6. Check that all source artifacts are tagged as `Migrated`
+6. Check that all source artifacts are tagged as `Migrated`  
+
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_4.png?raw=true)  
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
