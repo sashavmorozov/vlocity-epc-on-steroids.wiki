@@ -61,7 +61,7 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 
 **In the Spreadsheet**:
 1. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Get Callback URL_
-`PIC1_HERE`
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_1.png?raw=true)
 2. Copy the returned URL and paste it into a text editor. We will need it a bit later when setting up security settings in Salesforce
 
 > The callback URL may look like https://script.google.com/a/vlocity.com/macros/s/AKfycbwnbqsaGyAm08Z9YR635SZvrrGZw4tps38kvtXwIdPo-CJysTp9o/exec/auth/callback
@@ -71,11 +71,11 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 **In Salesforce organization:**
 1. Go to _Setup_ > _Apps_ > _App Manager_
 2. Chose the **View** operation for the _EPC on Steroids_ connected application
-`STEP2_PICTURE`
-2. Put the Callback URL from the previous step into the `Callback URL` field of the connected application. This is required to set up the authorization process
-`STEP3`
-3. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later
-`STEP4`
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_2.png?raw=true)  
+3. Put the Callback URL from the previous step into the `Callback URL` field of the connected application. This is required to set up the authorization process
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_3.png?raw=true)
+4. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_4.png?raw=true)
 > The changes to a connected app may take 2-10 minutes to settle. A good moment to have a coffee ☕
 
 **Return to the Spreadsheet:**
@@ -85,7 +85,7 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
  * _organizationType_: `production` or `sandbox`
  * _customerKey_: `Consumer Key` you obtained in the previous section
  * _customerSecret_: `Consumer Secret` you obtained in the previous section
-`PIC5_HERE`
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_5.png?raw=true)
 
 > This installation instruction step will be improved soon
 
