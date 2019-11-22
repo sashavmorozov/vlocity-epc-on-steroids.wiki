@@ -23,51 +23,74 @@ Installation process consists of the following activities:
 2. Clone the _EPC on Steroids_ repository (https://github.com/sashavmorozov/vlocity-epc-on-steroids) to your local machine using a preferred set of tools. You can even simply download the repository to your local machine from repository web interface
 
 ## Business Logic Deployment Steps
-1. Configure _Vlocity DX_ to use the cloned repository as a source
-![](https://raw.githubusercontent.com/sashavmorozov/github-content/master/ConfigureVDX_1.png)
-2. Configure Vlocity DX to use the target Salesforce organization as the target
+1. Configure _Vlocity DX_ to use the cloned repository as `Source` and your Salesforce organization as `Target`
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_1.png?raw=true)
+2. Configure Vlocity DX project to consider 
+ - VlocityTypesToFetch:
+    - DataRaptor
+    - IntegrationProcedure
+ - SalesforceTypesToFetch:
+    - ApexClass
+    - ConnectedApp
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)
 4. Choose all artifacts in the source and click the `Migrate with Dependencies` button
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)  
+
 5. Wait while Vlocity DX deploys source artifacts to the target environment. This can take some time
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_3.png?raw=true)  
+
 6. Check that all source artifacts are tagged as `Migrated`
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_4.png?raw=true)  
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
-1. `KKEKEKE > MAKE A COPY FROM EXISTING ARTICLE`
+1. Navigate to the latest version of the _EPC on Steroids_ spreadsheet
+2. Copy the template spreadsheet following _File_ > _Make a Copy_ in the menu bar
+3. Specify the target name and location for your spreadsheet
+
+All set. The spreadsheet is copied over together with an associated script project (where integration business logic is defined). 
 
 ## Connecting the _EPC on Steroids_ Spreadsheet and the Target Salesforce Organization
-The _EPC on Steroids_ uses OAuth2.0 authorization protocol to allow to securely access and manipulate with data stored in Salesforce organization (e.g. products, attributes, pricing configuration, etc.). 
+The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to securely access and manipulate data stored in the Salesforce organization (e.g. products, attributes, pricing configuration, etc.). 
 
-In the Spreadsheet:
-1. Go to Tools > Scripts
-2. Open the Authorization module and run the `getCallbackUrl` functon. The result may look like `XXXXXX`.
-3. Copy the returned value and paste it into a text editor. We will need it a bit later when setting up security settings in Salesforce
+**In the Spreadsheet**:
+1. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Get Callback URL_
+2. Copy the returned URL and paste it into a text editor. We will need it a bit later when setting up security settings in Salesforce
 
-In Salesforce:
-1. Go to Apps > EPC on Steroids > View
-2. Put the `callback URL` from the previous step into the `callback URL` field of the connected application. This is required to set up the authorization process
-3. Copy the `customerKey` value pand aste it into a text editor. We will need to provide it to the spreadsheet a bit later
+> The callback URL may look like https://script.google.com/a/vlocity.com/macros/s/AKfycbwnbqsaGyAm08Z9YR635SZvrrGZw4tps38kvtXwIdPo-CJysTp9o/exec/auth/callback
 
-Return to the Spreadsheet:
-1. Go to Tools > Scripts
+**In Salesforce organization:**
+1. Go to _Setup_ > _Apps_ > _App Manager_
+2. Chose the **View** operation for the _EPC on Steroids_ connected application
+`STEP1_PICTURE`
+2. Put the Callback URL from the previous step into the `Callback URL` field of the connected application. This is required to set up the authorization process
+3. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later
+
+> The changes to a connected app may take 2-10 minutes to settle. A good moment to have a coffee ☕
+
+**Return to the Spreadsheet:**
+1. In the menu bar, choose _Tools_ > _Script editor_
 2. Open the `Configuration` module
-3. Set the properties listed in the file according values from your organization:
- * organizationType: `production` or `sandbox`
- * customerKey: `customerKey` you obtained in the previous section
- * customerSecret: `Customer Secret` you obtained in the previous section
- * deploymentId: ID of the web app. You can get it from _Publish_ > _Deploy as web app..._ > `XOXOXOXO`
+3. Set the properties listed in the file according to values from your organization:
+ * _organizationType_: `production` or `sandbox`
+ * _customerKey_: `Consumer Key` you obtained in the previous section
+ * _customerSecret_: `Consumer Secret` you obtained in the previous section
+
+> This installation instruction step will be improved soon
 
 ## Authorization Test Run
 1. Open the _EPC on Steroids_ spreadsheet
-2. From the Navigation Bar, choose _Catalog Scripts_ > _Security_ > _Connect to Salesforce_
-3. In the opened side bar, click the `Authorize` button
-4. You will be redirected to a page requesting you to authorize access to Salesforce data from the Spreadsheet application
-5. Once authorized, you will be redirected to the authorization confirmation page. 
+2. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Connect to Salesforce_
+3. In the opened dialog, click the `Authorize` button
+4. You will be redirected to a page requesting you to authorize access to Salesforce data from the Spreadsheet application. The process will automatically pick up the Salesforce organization you are currently working at (the one you are logged in if any)
+5. Once authorized, you will be redirected to the authorization confirmation page 
+`PIC6`
 
 ## Data Loading Test Run
+`TODO: ADD ILLUSTRATIONS HERE`
 1. Open the _EPC on Steroids_ spreadsheet
 2. Create a new entry in the `Offerings` tab of the spreadsheet
 3. Select the entire row corresponding to the new offering
-4. From the Navigation Bar, choose _Catalog Scripts_ > _Security_ > Load Selected Rows to Vlocity EPC_
+4. From the menu bar, choose _Catalog Scripts_ > Load Selected Rows to Vlocity EPC_
 5. Once the process is completed, look up the created record in the target Salesforce organization
 
 
@@ -75,4 +98,6 @@ Return to the Spreadsheet:
 ## Other Notes
 
 ## Potential Deployment Issues
-1. Sandbox Salesforce organizations may reach limits in the number of created applications. Make sure that you can create at least one additional application within the target Salesforce organization. 
+1. Sandbox Salesforce organizations may reach limits in the number of created applications. Make sure that you can create at least one additional application within the target Salesforce organization
+2. You may see issues with the authorization process if you try to authorize the application during those 2-10 minutes that are needed by Salesforce to apply changes for your connected app. A message may include words like "invalid callback URL". Take another cup of coffee ☕ and repeat
+3. For all other unusual exceptions - contact amorozov@vlocity.com
