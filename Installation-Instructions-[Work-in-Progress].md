@@ -32,7 +32,8 @@ The installation process consists of the following activities:
     - IntegrationProcedure
  - Salesforce types:
     - ApexClass
-    - ConnectedApp
+    - ConnectedApp  
+
 ![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/step_2.png?raw=true)
 
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)
