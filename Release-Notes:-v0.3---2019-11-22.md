@@ -1,5 +1,7 @@
 # Summary
-A large number of exciting (capabilities, user experience) and important (security, installation) improvements. Massive performance improvements allowing to load thousands of records to Vlocity in a single load. 
+A large number of exciting (capabilities, user experience) and important (security, installation) improvements. Massive performance improvements allowing to load thousands of records to Vlocity in a single load 🚀
+
+Human-friendly user experience for authorization processes. 
 
 # New Features
 - Capability: Log management. Ability to track key milestones for loading, authorization and other operations
