@@ -66,23 +66,26 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 
 > The callback URL may look like https://script.google.com/a/vlocity.com/macros/s/AKfycbwnbqsaGyAm08Z9YR635SZvrrGZw4tps38kvtXwIdPo-CJysTp9o/exec/auth/callback
 
+> If requested, authorize the script to execute, follow the provided instructions
+
 **In Salesforce organization:**
 1. Go to _Setup_ > _Apps_ > _App Manager_
 2. Chose the **View** operation for the _EPC on Steroids_ connected application
-`STEP1_PICTURE`
+`STEP2_PICTURE`
 2. Put the Callback URL from the previous step into the `Callback URL` field of the connected application. This is required to set up the authorization process
+`STEP3`
 3. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later
-`STEP2_PICTURE_2-10MINUTES`
+`STEP4`
 > The changes to a connected app may take 2-10 minutes to settle. A good moment to have a coffee ☕
 
 **Return to the Spreadsheet:**
 1. In the menu bar, choose _Tools_ > _Script editor_
 2. Open the `Configuration` module
-3. Set the properties listed in the file according to values from your organization:
+3. Set the properties listed in the file according to values from your organization. Save the changes:
  * _organizationType_: `production` or `sandbox`
  * _customerKey_: `Consumer Key` you obtained in the previous section
  * _customerSecret_: `Consumer Secret` you obtained in the previous section
-`PIC1_HERE`
+`PIC5_HERE`
 
 > This installation instruction step will be improved soon
 
