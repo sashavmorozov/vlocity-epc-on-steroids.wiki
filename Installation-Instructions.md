@@ -155,4 +155,4 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 ## Potential Deployment Issues
 1. Sandbox Salesforce organizations may reach limits in the number of created applications. Make sure that you can create at least one additional application within the target Salesforce organization
 2. You may see issues with the authorization process if you try to authorize the application during those 2-10 minutes that are needed by Salesforce to apply changes for your connected app. A message may include words like "invalid callback URL". Take another cup of coffee ☕ and repeat
-3. For all other unusual exceptions - contact amorozov@vlocity.com
+3. For all other unusual exceptions - post a question in **epc-on-steroids** channel in slack
