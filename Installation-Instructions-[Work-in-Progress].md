@@ -115,7 +115,7 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 
 5. Once authorized, you will be redirected to the authorization confirmation page  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true)
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true | width=48)
 
 ## Data Loading Test Run
 `TODO: ADD ILLUSTRATIONS HERE`
