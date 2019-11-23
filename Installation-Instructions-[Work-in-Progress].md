@@ -115,15 +115,18 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 
 5. Once authorized, you will be redirected to the authorization confirmation page  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true | width=48)
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true)
 
 ## Data Loading Test Run
 `TODO: ADD ILLUSTRATIONS HERE`
 1. Open the _EPC on Steroids_ spreadsheet
 2. Create a new entry in the `Offerings` tab of the spreadsheet
-3. Select the entire row corresponding to the new offering
-4. From the menu bar, choose _Catalog Scripts_ > Load Selected Rows to Vlocity EPC_
-5. Once the process is completed, look up the created record in the target Salesforce organization
+3. Select the entire row corresponding to the new offering  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_1.png?raw=true)
+4. From the menu bar, choose _Catalog Scripts_ > Load Selected Rows to Vlocity EPC_  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_2.png?raw=true)
+5. Once the process is completed, look up the created record in the target Salesforce organization  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_3.png?raw=true)
 
 
 
