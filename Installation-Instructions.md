@@ -25,6 +25,7 @@ The installation process consists of the following activities:
 
 ## Business Logic Deployment
 1. Configure _Vlocity DX_ to use the cloned repository as `Source` and your Salesforce organization as `Target`  
+
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_1.png?raw=true" width="512"></kbd>
 
 2. Configure Vlocity DX project to consider 
@@ -121,15 +122,15 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 2. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Connect to Salesforce_
 3. In the opened dialog, click the `Authorize` button  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_1.png?raw=true)
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_1.png?raw=true" width="512"></kbd>   
 
 4. You will be redirected to a page requesting you to authorize access to Salesforce data from the Spreadsheet application. The process will automatically pick up the Salesforce organization you are currently working at (the one you are logged in if any)  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_2.png?raw=true)
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_2.png?raw=true" width="512"></kbd>   
 
 5. Once authorized, you will be redirected to the authorization confirmation page  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true)
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true" width="512"></kbd>   
 
 ## Data Loading Test Run
 `TODO: ADD ILLUSTRATIONS HERE`
@@ -137,16 +138,15 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
 2. Create a new entry in the `Offerings` tab of the spreadsheet
 3. Select the entire row corresponding to the new offering  
   
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_1.png?raw=true)  
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_1.png?raw=true" width="512"></kbd>     
 
 4. From the menu bar, choose _Catalog Scripts_ > Load Selected Rows to Vlocity EPC_  
   
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_2.png?raw=true)  
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_2.png?raw=true" width="512"></kbd>     
 
 5. Once the process is completed, look up the created record in the target Salesforce organization  
   
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_3.png?raw=true)  
-
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_3.png?raw=true" width="512"></kbd>     
 
 
 
