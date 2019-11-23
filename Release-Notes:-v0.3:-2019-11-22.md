@@ -6,7 +6,7 @@ A large number of exciting (capabilities, user experience) and important (securi
 Human-friendly user experience for authorization processes.  
 
 Get the latest spreadsheet template: [Vlocity.EPC on Steroids.Offering Catalog Bootstrap-20191117-3](https://docs.google.com/spreadsheets/d/1p09VbN9gxbkd-H5_XUdIGUuqp-qqsy-9EKhO3MTZUIQ/edit?usp=sharing)  
-Watch quick highlights of the features at: `ADD VIDEO HERE`
+Watch quick highlights of the features at: `ADD VIDEO HERE (PENDING-UNDER WEATHER)`
 
 # New Features
 - Capability: Log management. Ability to track key milestones for loading, authorization and other operations
