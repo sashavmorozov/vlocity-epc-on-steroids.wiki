@@ -53,7 +53,7 @@ The installation process consists of the following activities:
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_5.png?raw=true" width="512"></kbd>
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
-1. Navigate to the latest version of the _EPC on Steroids_ spreadsheet
+1. Open the latest version of the _EPC on Steroids_ spreadsheet. You can get the latest version at https://drive.google.com/drive/u/1/folders/1MRtvJw36zvEyvVKs-yIWdXZSV3TMjjrf
 2. Copy the template spreadsheet following _File_ > _Make a Copy_ in the menu bar  
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_1.png?raw=true" width="512"></kbd>  
