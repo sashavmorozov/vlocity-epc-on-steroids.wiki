@@ -62,14 +62,7 @@ The installation process consists of the following activities:
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_2.png?raw=true" width="512"></kbd>  
 
-4. In the menu bar, choose _Tools_ > _Script editor_ 
-5. In the script editor menu bar, choose _Publish_ > _Deploy as webapp..._ 
-6. Click the `Update` button  
-
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_3.png?raw=true" width="512"></kbd>  
-
-
-All set. The spreadsheet is copied over together with an associated script project (where integration business logic is defined). The spreadsheet business logic is also up and running.
+Almost set. The spreadsheet is copied over together with an associated script project, a little touch will be required closer to the end of the process.
 
 ## Connecting the _EPC on Steroids_ Spreadsheet and the Target Salesforce Organization
 The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to securely access and manipulate data stored in the Salesforce organization (e.g. products, attributes, pricing configuration, etc.). 
@@ -112,6 +105,16 @@ The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to secur
  * _customerSecret_: `Consumer Secret` you obtained in the previous section  
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_5.png?raw=true" width="512"></kbd>   
+
+4. In the menu bar, choose _Tools_ > _Script editor_ 
+5. In the script editor menu bar, choose _Publish_ > _Deploy as webapp..._ 
+6. Click the `Update` button  
+
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_3.png?raw=true" width="512"></kbd>  
+
+
+All set. The spreadsheet business logic is up and running and the authorization process should flow smoothly.
+
 
 >
 > This installation instruction step will be improved soon
