@@ -1,5 +1,15 @@
 ### Version: 0.4, Release date: 2019/12/15
 
+>
+>   * [Summary](#summary)
+>   * [Installation Instructions](#installation-instructions)
+>   * [New Features](#new-features)
+>   * [Bug Fixes](#bug-fixes)
+>   * [Improvements](#improvements)
+>   * [Breaking Changes](#breaking-changes)
+>   * [Other Changes](#other-changes)
+>
+
 # Summary
 This release was primarily focused on making the tool more humane and friendly. Now you have greater insights into what is happenning throughout the process, what errors out (if anything) and much more. A couple of capabilities are introduced as well, including the ability to upload decomposition relationships and (experimental) promotions.  
 
