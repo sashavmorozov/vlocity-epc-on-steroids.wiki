@@ -21,7 +21,9 @@ The installation process consists of the following activities:
 
 ## Pre-Deployment Steps
 1. Install _Vlocity DX_ on your local machine. You can use [this link](http://vlocity.s3-website-us-east-1.amazonaws.com/electron/index.html) to get the latest Vlocity DX release distributive
-2. Clone the [EPC on Steroids repository](https://github.com/sashavmorozov/vlocity-epc-on-steroids) to your local machine using a preferred set of tools. You can even simply download the repository to your local machine from repository web interface
+2. Download the latest available release from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases)
+
+> Alternatively, you can clone the [EPC on Steroids repository](https://github.com/sashavmorozov/vlocity-epc-on-steroids) to your local machine using a preferred set of tools. This will be the latest state of the application artifacts, however, some experimental (work in progress) features may be included
 
 ## Business Logic Deployment
 1. Configure _Vlocity DX_ to use the cloned repository as `Source` and your Salesforce organization as `Target`  
