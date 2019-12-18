@@ -43,6 +43,11 @@ The installation process consists of the following activities:
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)  
 
 4. Choose all artifacts in the source and click the `Migrate with Dependencies` button  
+  
+>
+> ⚠ If you are deploying to a Salesforce organization where the EPC on Steroids is already installed (for example, you are updating a previously installed application), **uncheck the ConnectedApp artifact**. An attempt to redeploy a connected application will fail and make the installation unsuccessful
+>  
+
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_3.png?raw=true" width="512"></kbd> 
 
