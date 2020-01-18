@@ -2,20 +2,19 @@ The application can be adopted by different groups within the Vlocity organizati
 
 Support for partner's and customer's organizations is planned for the nearest future.
 
-****************Table of Content
+> 
+> * [What's in it for me: Delivery Manager](#what-s-in-it-for-me--delivery-manager)
+> * [What's in it for me: Domain (EPC/CPQ/OM) Architect, Technical Architect](#what-s-in-it-for-me--domain--epc-cpq-om--architect--technical-architect)
+> * [What's in it for me: Pre-Sales Engineer](#what-s-in-it-for-me--pre-sales-engineer)
+> * [What's in it for me: Program Architect](#what-s-in-it-for-me--program-architect)
+> * [What's in it for me: Product Manager](#what-s-in-it-for-me--product-manager)
+> * [What's in it for me: Quality Assurance and Expert Services](#what-s-in-it-for-me--quality-assurance-and-expert-services)
+> * [What's in it for me: Training](#what-s-in-it-for-me--training)
+> * [What's in it for me: Organization Leaders](#what-s-in-it-for-me--organization-leaders)
+> * [What's in it for me: Centers of Excellence](#what-s-in-it-for-me--centers-of-excellence)
+>
 
-||o||
-|-|
 
-- [What's in it for me: Delivery Manager](#what-s-in-it-for-me--delivery-manager)
-- [What's in it for me: Domain (EPC/CPQ/OM) Architect, Technical Architect](#what-s-in-it-for-me--domain--epc-cpq-om--architect--technical-architect)
-- [What's in it for me: Pre-Sales Engineer](#what-s-in-it-for-me--pre-sales-engineer)
-- [What's in it for me: Program Architect](#what-s-in-it-for-me--program-architect)
-- [What's in it for me: Product Manager](#what-s-in-it-for-me--product-manager)
-- [What's in it for me: Quality Assurance and Expert Services](#what-s-in-it-for-me--quality-assurance-and-expert-services)
-- [What's in it for me: Training](#what-s-in-it-for-me--training)
-- [What's in it for me: Organization Leaders](#what-s-in-it-for-me--organization-leaders)
-- [What's in it for me: Centers of Excellence](#what-s-in-it-for-me--centers-of-excellence)
 
 ### What's in it for me: Delivery Manager
 
