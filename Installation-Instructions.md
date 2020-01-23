@@ -21,19 +21,17 @@ The installation process consists of the following activities:
 
 ## Pre-Deployment Steps
 1. Install _Vlocity DX_ on your local machine. You can use [this link](http://vlocity.s3-website-us-east-1.amazonaws.com/electron/index.html) to get the latest Vlocity DX release distributive
-2. Download the latest available release from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases)
+2. Download the latest available version of the application (zip) from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project. The description of each release includes a link to a corresponding _EPC on Steroids_ Google spreadsheet   
 
-2. Download the latest available version of the application (zip) from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the github project. The description of each release includes a link to a corresponding _EPC on Steroids_ Google spreadsheet
+<kbd><img src="https://via.placeholder.com/468x60" width="512"></kbd>
 
-<kbd><img src="https://via.placeholder.com/468x60?text=Release History@github" width="512"></kbd>
-
->
-> Note: The structure and automation scripts in the EPC on Steroids Google spreadsheet may change, so older versions of the spreadsheet may not support certain functions introduced in newwer versions EPC on Steroids. Make sure you use compatible versions of the Salesforce-side artifacts (the backend) and the Google Spreadsheet-side artifacts (the frontend)
->
+>  
+> Note: The structure and automation scripts in the EPC on Steroids Google spreadsheet may change, so older versions of the spreadsheet may not support certain functions introduced in newer versions EPC on Steroids. Make sure you use compatible versions of the Salesforce-side artifacts (the backend) and the Google Spreadsheet-side artifacts (the frontend)
+>  
 
 
 ## Connected Application Configuration
-A _connected application_ artifact is required to enable communication between the _EPC on Steroids_ spreadsheet (an application running on Google Apps Script) and a Salesforce organization. Use the following instructions to create a new connected application. If you already created a connected application (e.g. as a part of the previous installation), please verify that application configuration matches the configuration listed below.   
+A _connected application_ artifact is required to enable communication between the _EPC on Steroids_ spreadsheet (an application running on Google Apps Script) and a Salesforce organization. Use the following instructions to create a new connected application. If you already created a connected application (e.g. as a part of the previous installation), please verify that the application configuration matches the configuration listed below.   
 
 >
 > Starting with EPC on Steroids v0.5, the creation of a connected application artifact will become a manual step in the installation process. This was done to address an issue with automated deployment where application redeployment (or application upgrade) was failing because of the way how Salesforce manages uniquely generated keys for (consumer key and secret) for connected applications. 
@@ -57,7 +55,9 @@ A _connected application_ artifact is required to enable communication between t
 
 <kbd><img src="https://via.placeholder.com/468x60?text=Placeholder Text" width="512"></kbd>   
 
-4. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later  
+4. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later. Make sure you do not accidentally copy any space or newline symbols  
+
+`ADD NEW PIC`
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_4.png?raw=true" width="512"></kbd>  
 
@@ -70,7 +70,13 @@ A _connected application_ artifact is required to enable communication between t
 | 2  | IP Relaxation              | Relax IP restrictions            |
 | 3  | Refresh Token Policy       | Refresh token is valid until revoked    |
 
-7. If not, click the _Edit Policies_ button and update the fields accordingly. However, if you find these settings going against the policies used for your organization - feel free to leave the settings as is but be prepared to manually vet users and incoming IP addresses.
+7. If not, click the _Edit Policies_ button and update the fields accordingly   
+
+>  
+> If you find these settings going against the policies used for your organization - feel free to leave the settings as-is but be prepared to manually vet users and incoming IP addresses.
+>  
+
+8. We will need to make a little touch to the connected application a little later, so keep the tab in your browser open   
 
 ## Business Logic Deployment
 1. Unpack the downloaded application package to a preferred location on your local machine
@@ -103,10 +109,14 @@ A _connected application_ artifact is required to enable communication between t
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_5.png?raw=true" width="512"></kbd>
 
-6. This part of installation is considered completed
+6. This part of the installation is considered complete
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
-1. Open the compatible version of the _EPC on Steroids_ spreadsheet using a preferred browser. Every _EPC on Steroids_ release has a reference to a corresponding spreadsheet artifact. Look for a link in the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the github project
+1. Open the latest compatible version of the _EPC on Steroids_ spreadsheet using a preferred browser. Every _EPC on Steroids_ release has a reference to a corresponding spreadsheet artifact. Look for a link in the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project   
+
+<kbd><img src="https://via.placeholder.com/468x60" width="512"></kbd>   
+
+
 2. Copy the template spreadsheet following _File_ > _Make a Copy_ in the menu bar  
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_1.png?raw=true" width="512"></kbd>  
@@ -117,8 +127,8 @@ A _connected application_ artifact is required to enable communication between t
 
 Almost set. The spreadsheet is copied over together with an associated script project, a little touch will be required closer to the end of the process.
 
-## Connecting the _EPC on Steroids_ Spreadsheet and the Target Salesforce Organization
-The _EPC on Steroids_ uses the OAuth2.0 authorization protocol to allow to securely access and manipulate (push and pull) data stored in the Salesforce organization (e.g. products, attributes, pricing configuration, etc.). 
+## Connecting the EPC on Steroids Spreadsheet and the Target Salesforce Organization
+The _EPC on Steroids_ application uses the OAuth2.0 authorization protocol to allow to securely access and manipulate (push and pull) data stored in the Salesforce organization (e.g. products, attributes, pricing configuration, etc.). 
 
 **In the Spreadsheet**:
 For this step, we will need `Consumer Key` and `Customer Secret` values you previously copied to a text editor when configuring a connected application in your Salesforce organization
@@ -126,10 +136,12 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 1. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Configure connection to Salesforce_
 
 >
-> If you are running a script for the first time, you may be asked to authorize the script to run. Follow wizard's instructions  
+> If you are running a script for the first time, you may be asked to authorize the script to run. Follow the wizard's instructions  
 >
 
-<kbd><img src="https://via.placeholder.com/468x60?text=Placeholder Text" width="512"></kbd>
+<kbd><img src="https://via.placeholder.com/468x60?text=Placeholder Text" width="512"></kbd>   
+
+
 2. Use the previously generated `Consumer Key` and `Customer Secret` values to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
 
 <kbd><img src="https://via.placeholder.com/468x60?text=Placeholder Text" width="512"></kbd>
@@ -168,7 +180,7 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 
 All set. The spreadsheet business logic is up and running and the authorization process should flow smoothly.
 
->
+> 
 > This installation instruction step will be improved soon
 >
 
@@ -191,12 +203,14 @@ All set. The spreadsheet business logic is up and running and the authorization 
 1. Open the _EPC on Steroids_ spreadsheet
 2. Check (tick) one of the rows in the Offerings tab  
   
-`UPDATE PIC`
+`UPDATE PIC`   
+
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_1.png?raw=true" width="512"></kbd>     
 
 4. From the menu bar, choose _Catalog Scripts_ > Load only checked rows to Vlocity EPC_  
 
-`UPDATE PIC`  
+`UPDATE PIC`   
+
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_2.png?raw=true" width="512"></kbd>     
 
 5. Once the process is completed, look up the created record in the target Salesforce organization  
@@ -207,8 +221,15 @@ All set. The spreadsheet business logic is up and running and the authorization 
 
 ## Other Notes
 
+## Dependencies
+The _EPC on Steroids_ application includes a set of generic functions to manipulate with Vlocity catalog data structures (including maintenance functions). As an example, one can regenerate the infamous `JSON_Attribute__c` field for a given product record; or regenerate UI layouts for a given object type. These functions are not specific for the _EPC on Steroids_ toolkit and are defined in a separate repository, Vlocity Utilities, with other common useful functions.
+
+To use all automation capabilities, you need to install Vlocity Utilities as well (https://github.com/sashavmorozov/vlocity-utilities)
+
 ## Potential Deployment Issues
 1. Sandbox Salesforce organizations may reach limits in the number of created applications. Make sure that you can create at least one additional application within the target Salesforce organization
 2. You may see issues with the authorization process if you try to authorize the application during those 2-10 minutes that are needed by Salesforce to apply changes for your connected app. A message may include words like "invalid callback URL". Take another cup of coffee ☕ and repeat
-3. For all other unusual exceptions - post a question in **epc-on-steroids** channel in slack
-4. We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Share your case and we will help to get through
+3. We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Share your case and we will help to get through
+4. For all other unusual exceptions - post a question in **#epc-on-steroids** channel in slack or shoot an email to epc-on-steroids@vlocity.com   
+
+Happy catalog configuration!
