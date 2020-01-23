@@ -21,8 +21,7 @@ We also improved the application configuration user experience and error detecti
 
 For the lastest and greatest spreadsheet template, refer to the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) page
 
-Many thanks to those who trialed the tool and shared valuable feedback: _abraganza_, _ajager_, _
-avaishampayan_, _gsaveliev_, _ekutepov_, _fbiricotti_, _thackett_
+Many thanks to those who trialed the tool and shared valuable feedback: _abraganza_, _ajager_, _avaishampayan_, _gsaveliev_, _ekutepov_, _fbiricotti_, _thackett_
 
 # Installation Instructions
 We added a couple of additional steps into the installation instructions to address certain issues related to the application upgrade. Get the latest instructions at https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation-Instructions
