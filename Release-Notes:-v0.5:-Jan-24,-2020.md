@@ -15,6 +15,8 @@
 Starting the new year with a bucket of new cool features (including those many of you asked or even demanded).
 This release introduces the ability to retrieve (pull) information about already configured entities from your Salesforce organization into a Google spreadsheet. Adopting the applications for your implementation process becomes even easier. Reusing and sharing catalog configurations between teams and projects get to a new level. Check this quick video to see the feature in action: `ADD QUICK RECO`.
 
+[![Data import from a SFDC organization](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.5/data-import-thumbnail.png?raw=true)](https://drive.google.com/file/d/1P1MLAL4Ni5g30VmN4Gmxs1eugfzZohnO/view)
+
 We also worked on one of the most annoying parts of the application - connection to a Salesforce organization. Now if your session expires, the application will seamlessly re-establish the connection to your Salesforce organization without the need to do anything manually.
 
 We also improved the application configuration user experience and error detection mechanisms. See more information about these and other features and improvements below.  
