@@ -35,28 +35,27 @@ That's right. We got the capability to reach out to a Salesforce organization an
 > At this point, the number of records retrieved from a Salesforce organization is limited by 500 records. E.g. you can import up to 500 product definitions from a connected Salesforce organization into your EoS spreadsheet. This limitation is planned to be addressed in future releases
 >
 
-<kbd><img src="https://user-images.githubusercontent.com/46906391/70571788-657da980-1b96-11ea-82e8-ea7698b1fabb.png" width="1024"></kbd>
-
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.5/import-data.gif?raw=true"></kbd>
 
 ### Capability: Human-friendly dialog for connection configuration
 We crafter a new friendly dialog to support application connection configuration. This improvement also contributes to better application security 
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_2.png?raw=true" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.5/connection-configuration.png?raw=true" width="256"></kbd>
 
 ### Capability: Ability to ignore strikethrough rows
 Sometimes we want to keep the data in the sheet for historical purposes and simply strike it out. Now you can do this and the EoS application will simply ignore such rows
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_2.png?raw=true" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.5/strikethrough-rows.png?raw=true" width="1024"></kbd>
 
 ### User Experience: Ability to better detect loading errors
-Sometimes due to data issue (e.g. requried objects are missing) no data is loaded. But no errors are thrown either. With a new error detection mechanism, the application compares the expected and actual number of created records to spot potential data issues
+Sometimes due to data issues (e.g. required objects are missing) no data is loaded. But no errors are thrown either. With a new error detection mechanism, the application compares the expected and actual number of created records to spot potential data issues
 
-<kbd><img src="https://user-images.githubusercontent.com/46906391/71176747-d2660300-226a-11ea-89a6-37cdcef9aa51.png" width="512"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.5/error-detection.png?raw=true" width="256"></kbd>
 
 ### User Experience: Once connected, provide confirmation message with clearly indicating the connected org name
 A little improvement to indicate which organization the EoS app is connected.  
 
-<kbd><img src="https://user-images.githubusercontent.com/46906391/70572637-13d61e80-1b98-11ea-8c31-126acd750c11.png" width="512"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.5/connection-endpoint.png?raw=true" width="256"></kbd>
 
 # Bug Fixes
 - Correcting some bugs in the loading process from non-data tabs
