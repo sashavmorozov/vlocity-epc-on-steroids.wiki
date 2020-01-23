@@ -1,4 +1,3 @@
-# IN PROGRESS 
 ### Version: 0.5, Release date: 2020/01/24
 
 >
