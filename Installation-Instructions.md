@@ -61,6 +61,17 @@ A _connected application_ artifact is required to enable communication between t
 
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_4.png?raw=true" width="512"></kbd>  
 
+5. In the _EPS on Steroids_ connected application, click the _Manage_ button
+6. Verify that the following fields are set up as listed below   
+
+| #  | Property                   | Value                            |
+| -- | -------------------------- | -------------------------------- |
+| 1  | Permitted Users            | All users may self-authorize     |
+| 2  | IP Relaxation              | Relax IP restrictions            |
+| 3  | Refresh Token Policy       | Refresh token is valid until revoked    |
+
+7. If not, click the _Edit Policies_ button and update the fields accordingly. However, if you find these settings going against the policies used for your organization - feel free to leave the settings as is but be prepared to manually vet users and incoming IP addresses.
+
 ## Business Logic Deployment
 1. Unpack the downloaded application package to a preferred location on your local machine
 2. Configure _Vlocity DX_ to use the selected location as `Source` and your Salesforce organization as `Target`  
