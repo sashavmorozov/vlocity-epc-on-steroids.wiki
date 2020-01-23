@@ -204,14 +204,10 @@ All set. The spreadsheet business logic is up and running and the authorization 
 1. Open the _EPC on Steroids_ spreadsheet
 2. Check (tick) one of the rows in the Offerings tab  
   
-`UPDATE PIC`   
-
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_1.png?raw=true" width="512"></kbd>     
 
 4. From the menu bar, choose _Catalog Scripts_ > Load only checked rows to Vlocity EPC_  
-
-`UPDATE PIC`   
-
+  
 <kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_2.png?raw=true" width="512"></kbd>     
 
 5. Once the process is completed, look up the created record in the target Salesforce organization  
