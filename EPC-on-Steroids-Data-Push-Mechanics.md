@@ -11,11 +11,11 @@ The _EPC on Steroids_ application is designed to provide a quick and easy way to
 ### Data Push (Upload) Process Mechanics
 
 The _EPC on Steroid_ application always uses the _upsert_ approach when processing a request to upload a set of records from the spreadsheet to Vlocity EPC (running in your Salesforce organization). Simply put:
-1. Each record in a spreadsheet has a unique identifier (e.g. Product Code is used to uniquely identify product offerings in the EoS spreadsheet). This unique identifier is sometimes referred to as a unique key, primary key or matching key
+1. Each record in a spreadsheet has a unique identifier (e.g. Product Code is used to uniquely identify product offerings in the EoS spreadsheet). This unique identifier is sometimes referred to as a _unique key_, _primary key_ or _matching key_
 2. If the EoS application is unable to find a record with a particular unique identifier in the connected Salesforce organization - a new record with this key will be created
 3. If the EoS application is able to find a record with a particular unique identifier in the connected Salesforce organization - that record will be updated using data from the spreadsheet
 
-For more information on the upsert data management pattern, please refer to [Merge (Upsert) in SQL](https://en.wikipedia.org/wiki/Merge_(SQL))
+For more information on the upsert data management pattern, please refer to the [Merge (Upsert) in SQL](https://en.wikipedia.org/wiki/Merge_(SQL)) article on Wikipedia.
 
 >
 > **Note**: If, for some reason, the EoS application finds more than one record with the same (supposedly unique) key - the upload process will be terminated and a corresponding error will be logged for further analysis by the implementation team.
