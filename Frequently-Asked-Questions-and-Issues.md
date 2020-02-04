@@ -1,8 +1,17 @@
 >
->   * [Q1. Why my products show "Attempt to de-reference null" error in Vlocity Product Console?](#q1-why-my-products-show-attempt-to-de-reference-null-error-in-vlocity-product-console)
+>   * [Q1. What are the practical limits for EPC on Steroids when uploading records in bulk?](#q1-what-are-the-practical-limits-for-epc-on-steroids-when-uploading-records-in-bulk)
+>   * [Q2. Why my products show "Attempt to de-reference null" error in Vlocity Product Console?](#q2-why-my-products-show-attempt-to-de-reference-null-error-in-vlocity-product-console)
 >
 
-#### Q1. Why my products show "Attempt to de-reference null" error in Vlocity Product Console?
+#### Q1. What are the practical limits for EPC on Steroids when uploading records in bulk?
+At this moment, the maximum number of records that can be uploaded to a Salesforce organization is around 1500.
+The Google App framework allows a single script (automation process) to be executed for a maximum of 6 minutes (https://developers.google.com/apps-script/guides/services/quotas). So, everything that fits a 6-minutes window is uploaded successfully. Beyond that - unfortunately, the script is going to be terminated.
+
+If you need to upload more than 1500 records, you can always use the process to upload only selected (checked) records. 
+
+Long-term, we plan to research this constrain in more details and increase practical limitations
+
+#### Q2. Why my products show "Attempt to de-reference null" error in Vlocity Product Console?
 If you try to view a product record created by the _EOS_ and it says "Attempt to de-reference null", then it likely comes from a not-fully-configure object type. If an object type does not have a configured _layout_, that typically leads to that large red banner in Vlocity Product Console.
 
 <kbd><img src="https://user-images.githubusercontent.com/46906391/70662511-421e3180-1c5e-11ea-8b88-171df7dde299.png" width=512px/><kbd>
@@ -17,3 +26,4 @@ Once done:
 4. From the taskbar, choose _Catalog Scripts_ > _EPC Jobs_ > _Regenerate Object Types Layouts_  
 
 This is somewhat a time-consuming operation (executed asynchronously), so allow some time to see results in the Vlocity  Product Console
+
