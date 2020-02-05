@@ -1,3 +1,14 @@
+>
+> * [Foundation Entities](#foundation-entities)
+> * [Atomic Entities: Offerings and Other Specifications](#atomic-entities-offerings-and-other-specifications)
+> * [Relationship Entities: Relationships for Offerings and Other Specifications](#relationship-entities-relationships-for-offerings-and-other-specifications)
+> * [Atomic Entities: Promotions](#atomic-entities-promotions)
+> * [Relationship Entities: Relationships for Promotions](#relationship-entities-relationships-for-promotions)
+> * [Atomic Entities: Order Management (for future use)](#atomic-entities-order-management-for-future-use)
+> * [Relationship Entities: Relationships for Order Management](#relationship-entities-relationships-for-order-management)
+> * [Others](#others)
+>
+
 The _EPC on Steroids_ application allows catalog design and configuration teams to upload a number of different artifacts from the spreadsheet into the Vlocity EPC. Some of these artifacts are fundamental and can be loaded into the Vlocity EPC independently (e.g. definitions for object types, attributes, picklists, etc.), while others need some supporting entities uploaded as pre-requisites (e.g. definitions of promotion assignments require both promotions and offerings definitions uploaded first). 
 
 This reasonably puts a question: if one starts from scratch, what is the right sequence to load records from EoS into the Vlocity EPC, so that the offers and other artifacts can be successfully used by Vlocity modules like EPC, CPQ, and OM?
