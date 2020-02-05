@@ -12,7 +12,7 @@ In this article, we share a _suggested_ sequence of steps to load artifacts from
 
 The suggested process structure is schematically illustrated below. Use this diagram as a reference and tailor the process to your environment and requirements.
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true" width="512"></kbd>
+<kbd><a href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true" width="512"></a></kbd>
 
 A similar process flow is also available in the _EPC on Steroids_ spreadsheet for your reference.
 
