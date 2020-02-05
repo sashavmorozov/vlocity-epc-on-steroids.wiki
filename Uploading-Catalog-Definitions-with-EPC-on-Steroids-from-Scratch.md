@@ -74,3 +74,7 @@ A similar process flow is also available in the _EPC on Steroids_ spreadsheet fo
 **Relationship entities** further enrich the definition of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
 
 * Decomposition Relationships
+
+### Others
+
+Once data is uploaded into the Vlocity EPC, you will need to execute catalog maintenance jobs and other tweaks that you have on your project
