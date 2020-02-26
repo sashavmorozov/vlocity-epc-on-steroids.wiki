@@ -12,7 +12,7 @@ For a quick capability demonstration, watch this recording: `ADD_RECORDING_HERE`
 
 ![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true)  
 
-1. Using the checkboxes in the column _A_, check the records to upload. This can be both existing (changed) and brand new (created) rows in the sheet
+2. Using the checkboxes in the column _A_, check the records to upload. This can be both existing (changed) and brand new (created) rows in the sheet
 
 >  
 > Instead of ticking each row to upload, you can also copy/paste the checkbox to mark the rows of interest. Spreadsheets are great! Also, consider using the operations available in the _Select Rows_ taskbar menu item
@@ -20,20 +20,20 @@ For a quick capability demonstration, watch this recording: `ADD_RECORDING_HERE`
 
 ![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true)
 
-1. From the taskbar, choose _Catalog Scripts_ > _Load only checked rows to Vlocity EPC_ to upload the selected set of records 
+3. From the taskbar, choose _Catalog Scripts_ > _Load only checked rows to Vlocity EPC_ to upload the selected set of records 
 
 ![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true)  
 
-1. The application initiates the data upload process (the process may also be referred to as _data push_). You will see the progress of the operation as it is being executed
+4. The application initiates the data upload process (the process may also be referred to as _data push_). You will see the progress of the operation as it is being executed
 
-1. Once the process is completed, you can review key process steps and supporting details (i.e. process logs). This comes handy especially if some errors were detected throughout the process
+5. Once the process is completed, you can review key process steps and supporting details (i.e. process logs). This comes handy especially if some errors were detected throughout the process
 
 ![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true) 
 
-1. Finally, the uploaded data is available in the Vlocity EPC. You now can view the records in your Salesforce organization
+6. Finally, the uploaded data is available in the Vlocity EPC. You now can view the records in your Salesforce organization
 
 ![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true) 
 
 >  
-> 1. You may need to run some EPC data maintenance jobs to make sure the configurations are properly cached for the Vlocity CPQ applications (regenerate JSON attributes, reset platform cache, etc.)  
+> You may need to run some EPC data maintenance jobs to make sure the configurations are properly cached for the Vlocity CPQ applications (regenerate JSON attributes, reset platform cache, etc.)  
 >  
