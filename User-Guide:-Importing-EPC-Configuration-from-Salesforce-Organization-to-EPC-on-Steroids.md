@@ -10,20 +10,18 @@ For a quick capability demonstration, watch this recording: `ADD_RECORDING_HERE`
 ## How To
 1. Navigate to the tab for which you want to import records from a connected Salesforce organization (e.g. if you want to import offerings records, navigate to the `Offerings` tab)   
 
-![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true)  
+<kbd><a href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-import/step_1.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-import/step_1.png?raw=true" width="512"></a></kbd>
 
-2. From the taskbar, choose _Catalog Scripts_ > _Data import_ > Import entity for the current sheet from Catalog_  
+2. From the taskbar, choose _Catalog Scripts_ > _Data import_ > _Import entity for the current sheet from Catalog_  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true)  
+<kbd><a href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-import/step_2.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-import/step_2.png?raw=true" width="512"></a></kbd> 
 
 3. The application copies the sheet structure (columns and formatting) and initiates the data import process (the process may also be referred to as _data pull_)
 
 4. Once the process is completed, the imported data will be available in the _Data Import Sandbox_ sheet
 
-![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true) 
+<kbd><a href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-import/step_3.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-import/step_3.png?raw=true" width="512"></a></kbd>
 
 >
 > 1. The application will import the first 500 records retrieved from the connected Salesforce organization (arbitrary, not sorted, 500 records). If there are more than 500 records available in your organization, only 500 of them will be retrieved and pasted into the _Data Import Sandbox_ sheet  
 > 2. The application retreives data from a connected Salesforce organization and pastes them into the sheet as **values** only. The application does not use formulas that are typically available in EoS sheets (e.g. an automatically generated product code). Keep this in mind when copying data from the _Data Import Sandbox_ sheet to your EoS sheet (e.g. the `Offerings` tab)
-
-![](https://github.com/sashavmorozov/github-content/blob/master/stub-content/good-afternoon-sasha-small.png?raw=true)
