@@ -1,23 +1,36 @@
 ## Purpose
-Fairly often you may want to upload only part of the configuration from the spreadsheet to Vlocity EPC configuration. For example, you updated description for a couple of products while the rest hundred of products remain as-is. Re-uploading the entire configuration would be unwise (and also slow). 
+The _EPC on Steroids_ allows you to push (upload) _specific parts (subsets)_ of the catalog configuration (per sheet) directly into a connected Salesforce organization, so that you don't have to upload the complete configuration into Vlocity EPC every time. This significantly helps to speed up implementation of small (point) changes like introducing a small number of new offers, changing pricing for a subset of offers, renaming specific attributes, etc.
 
-Luckily, you can upload only a portion of the configuration and keep the rest records intact. As always, you still work in the context of a single tab when pushing configuration to Vlocity EPC.
+>  
+> **Note**: Business-as-usual (BAU) changes generally fall into this category. Faster BAU operations support is a significant competitive advantage for a service provider  
+>
 
 ## How To
-1. Navigate to the tab from which you want to upload configuration  
+1. Navigate to the tab from which you want to upload records into a connected Salesforce organization (e.g. if you want to upload offerings records, navigate to the `Offerings` tab)   
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_1.png?raw=true)  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-upload-selected-only/step_1.png?raw=true)  
 
-2. Highlight the rows you want to upload  
+2. Using the checkboxes in the column _A_, check the records to upload. This can be both existing (changed) and brand new (created) rows in the sheet
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_2.png?raw=true)  
+>  
+> Instead of ticking each row to upload, you can also copy/paste the checkbox to mark the rows of interest. Spreadsheets are great! Also, consider using the operations available in the _Select Rows_ taskbar menu item
+> 
 
-3. From the taskbar, choose Load Selected Rows to Vlocity EPC  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-upload-selected-only/step_2.png?raw=true)  
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_3.png?raw=true)  
+3. From the taskbar, choose _Catalog Scripts_ > _Load only checked rows to Vlocity EPC_ to upload the selected set of records 
 
-4. Once the process is completed, you will see a confirmation message. Feel free to check Vlocity EPC configuration  
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-upload-selected-only/step_3.png?raw=true)   
 
-![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-only-specific-rows-to-vlocity-epc/step_4.png?raw=true)  
+4. The application initiates the data upload process (the process may also be referred to as _data push_). You will see the progress of the operation as it is being executed
+
+5. Once the process is completed, you can review key process steps and supporting details (i.e. process logs). This comes handy especially if some errors were detected throughout the process
+
+![](https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/data-upload-selected-only/step_4.png?raw=true)   
+
+6. Finally, the uploaded data is available in the Vlocity EPC. You now can view the records in your Salesforce organization
 
 
+>  
+> You may need to run some EPC data maintenance jobs to make sure the configurations are properly cached for the Vlocity CPQ applications (regenerate JSON attributes, reset platform cache, etc.)  
+>  
