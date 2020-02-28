@@ -1,8 +1,6 @@
 ## Purpose
 The _EPC on Steroids_ allows you to import the catalog configuration (per sheet) directly from a connected Salesforce organization, so that you don't have to start from scratch. This significantly helps to speed up the catalog management processes as well as the application adoption process in general. 
 
-For a quick capability demonstration, watch this recording: `ADD_RECORDING_HERE`
-
 >  
 > **Note**: With the _EPC on Steroids_ application you can import only up to 500 records from a connected Salesforce organization for a given sheet. This is a hard limit at this time and we are working on overcoming this limitation. On the bright side, 500 records for a particular entity (sheet) is a fairly solid limit that won't constrain you in the majority of cases 
 >
