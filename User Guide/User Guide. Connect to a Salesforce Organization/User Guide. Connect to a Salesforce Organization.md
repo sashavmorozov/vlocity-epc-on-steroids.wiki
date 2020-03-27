@@ -6,7 +6,7 @@ This article covers the process of connecting the _EPC on Steroids_ spreadsheet 
 >
 
 >  
-> We assume that you already configured the connection to your Salesforce organization. If not, refer to this article: ![User Guide. Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization)  
+> We assume that you already configured the connection to your Salesforce organization. If not, refer to this article: [User Guide. Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization)  
 >
 
 ## How To

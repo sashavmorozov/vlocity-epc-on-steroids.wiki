@@ -2,7 +2,7 @@
 This article covers the process of disconnecting _EPC on Steroids_ spreadsheet from your Salesforce organization where the _EPC on Steroids_ app is installed. This may be needed if you, for example, want to connect to another Salesforce organization
 
 >  
-> **Note**: We assume that you already configured the connection to your Salesforce organization. If not, refer to this article: ![User Guide. Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization)  
+> **Note**: We assume that you already configured the connection to your Salesforce organization. If not, refer to this article: [User Guide. Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization)  
 >
 
 ## How To
