@@ -11,13 +11,13 @@ One of the key benefits provided by the _EPC on Steroids_ is the ability to uplo
 
 1. Log into your Salesforce organization
 
-1. Go to _Setup_ > _Apps_ > _App Manager_
+2. Go to _Setup_ > _Apps_ > _App Manager_
 
-1. Choose the **View** operation for the _EPC on Steroids_ connected application  
+3. Choose the **View** operation for the _EPC on Steroids_ connected application  
 
 ![](https://dummyimage.com/600x400/fff/aaa.png&text=Lorem+ipsum)  
 
-1. Copy the `Consumer Key` and `Customer Secret` values from the application details and paste them into a text editor. We will need them shortly
+4. Copy the `Consumer Key` and `Customer Secret` values from the application details and paste them into a text editor. We will need them shortly
 
 ### In the Spreadsheet
 
@@ -25,11 +25,11 @@ One of the key benefits provided by the _EPC on Steroids_ is the ability to uplo
 
 ![](https://dummyimage.com/600x400/fff/aaa.png&text=Lorem+ipsum)     
 
-1. Use the previously copied `Consumer Key` and `Customer Secret` values to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
+2. Use the previously copied `Consumer Key` and `Customer Secret` values to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
 
 ![](https://dummyimage.com/600x400/fff/aaa.png&text=Lorem+ipsum)      
 
-1. Once the process is completed, you will receive a confirmation message
+3. Once the process is completed, you will receive a confirmation message
 
 ![](https://dummyimage.com/600x400/fff/aaa.png&text=Lorem+ipsum)      
 
