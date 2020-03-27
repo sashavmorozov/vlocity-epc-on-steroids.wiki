@@ -35,4 +35,6 @@ This article covers the process of connecting the _EPC on Steroids_ spreadsheet 
 
 ## Typical Connection Issue
 
-1. If you see an error related to the callback URL, the configuration of the connected application in Salesforce either was not done completely or the configuration didn't take effect yet (changes can take up to 10 minutes to propagate)
+1. If you see an error related to the callback URL, the configuration of the connected application in Salesforce either was not done completely or the configuration didn't take effect yet (changes can take up to 10 minutes to propagate). You may need to wait a little. Have a cup of coffee ☕
+
+2. If you see an error related to the invalid client identifier, there is a chance that consumer key and secret likely differ in the spreadsheet and in the connected application on your Salesforce organization. You will need to double-check the configuration
