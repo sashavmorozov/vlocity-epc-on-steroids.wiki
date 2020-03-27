@@ -1,0 +1,3 @@
+1. [Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization)
+2. [Connect to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Connect-to-a-Salesforce-Organization)
+3. [Disconnect from a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Disconnect-from-a-Salesforce-Organization)
