@@ -13,7 +13,7 @@
    1. Set Up and Initial Configuration
    1. Connect to a Salesforce Organization
    1. Upload Data to a Salesforce Organization
-   1. Download Data from a Salesforce Organization
+   1. [Download Data from a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Download-Data-from-a-Salesforce-Organization)
    1. Run EPC Jobs
    1. Other Operations
 
