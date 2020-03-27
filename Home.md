@@ -10,7 +10,7 @@
    1. [Typical Installation Issues](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Typical-Installation-Issues)
 
 2. USER GUIDE
-   1. Set Up and Initial Configuration
+   1. [Set Up and Initial Configuration](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Typical-Installation-Issues)
    1. [Connect to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Connect-to-a-Salesforce-Organization-navigation)
    1. Upload Data to a Salesforce Organization
    1. [Download Data from a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Download-Data-from-a-Salesforce-Organization)
@@ -34,7 +34,7 @@
    1. Distribution
 
 6. SUPPORT
-   1. FAQ
+   1. [FAQ](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Support.-FAQ)
    1. Getting Help
    1. Contribution Guide
    1. Upgrade Guide
