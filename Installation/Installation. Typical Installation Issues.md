@@ -21,7 +21,7 @@ You may see issues with the authorization process with a message including words
 
 ### IP Filtering and Other Network Settings
 
-We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Verify that you properly configured connected application policy. Refer to [Installation Instructions]() for more details  
+We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Verify that you properly configured connected application policy. Refer to [Installation Instructions](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions#connected-application-configuration) for more details  
 
 ### Anything Else
 

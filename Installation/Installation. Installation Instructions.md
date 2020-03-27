@@ -224,9 +224,6 @@ The _EPC on Steroids_ application includes a set of generic functions to manipul
 To use all automation capabilities, you need to install Vlocity Utilities as well (https://github.com/sashavmorozov/vlocity-utilities)
 
 ## Potential Deployment Issues
-1. Sandbox Salesforce organizations may reach limits in the number of created applications. Make sure that you can create at least one additional application within the target Salesforce organization
-2. You may see issues with the authorization process if you try to authorize the application during those 2-10 minutes that are needed by Salesforce to apply changes for your connected app. A message may include words like "invalid callback URL". Take another cup of coffee ☕ and repeat
-3. We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Share your case and we will help to get through
-4. For all other unusual exceptions - post a question in **#epc-on-steroids** channel in slack or shoot an email to epc-on-steroids@vlocity.com   
+Refer to the [Typical Installation Issues](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Typical-Installation-Issues) article if you face issues during the installation process
 
 Happy catalog configuration!
