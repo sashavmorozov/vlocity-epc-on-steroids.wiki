@@ -20,7 +20,3 @@ This article covers the process of disconnecting _EPC on Steroids_ spreadsheet f
 3. Once the process is completed, you will receive a confirmation message
 
 ![](https://dummyimage.com/600x400/fff/aaa.png&text=Lorem+ipsum)      
-
->
-> If you are configuring the connection the first time, you may want to redeploy the application to be on a safe side. Please refer to the installation instructions for more information on redeploying the application
->

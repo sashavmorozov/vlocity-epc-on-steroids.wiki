@@ -29,9 +29,6 @@ This article covers the process of connecting the _EPC on Steroids_ spreadsheet 
 
 ![](https://dummyimage.com/600x400/fff/aaa.png&text=Lorem+ipsum)      
 
->
-> If you are configuring the connection the first time, you may want to redeploy the application to be on a safe side. Please refer to the installation instructions for more information on redeploying the application
->
 
 ## Typical Connection Issue
 
