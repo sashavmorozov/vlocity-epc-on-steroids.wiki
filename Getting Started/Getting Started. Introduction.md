@@ -15,6 +15,18 @@ The _EPC on Steroids_ is a toolkit aimed to automate and streamline Vlocity EPC 
 
 Depading on what your role is, you may find additional value from the toolkit. Check the [Value Proposition](https://google.com) page for more details
 
+## EPC on Steroids Benefits
+
+ 1. Promoting consistent EPC design practices by using a predefined template to document the product model design
+ 1. Enabling artifacts sharing between projects, thus promoting configuratin re-use
+ 1. Ability to collaborate on the design and configuration by team members, in parallel
+ 1. Ability to automatically push the product model design, the "to-be" model, to a Salesforce org, the "as-is" model
+ 1. Ability to push the product model design to different Salesforce orgs (note that this is not a replacement for a proper release management process)
+ 1. The massive improvement in configuration accuracy and turn-around - fewer clicks, shorter time-to-configure, faster time-to-market
+ 1. Ability to consistently generate Vlocity codes for product model artifacts (picklists, attributes, offers, categories, etc.)
+ 1. Ability to leverage other spreadsheet tools, including formulas, conditional formatting, lookups, macros and scripts, etc.
+ 1. Provide a shareable catalog configuration design format for customers, partners and 3rd parties
+
 ## Benchmark
 
 We ran a simple scenario to use as a benchmark and count the number of clicks required to configure a simple product offering for iPhone 11 Pro Max. Turns out, when starting from scratch, a catalog implementation engineer has to make `~100-200` clicks and `1-2h` to set up the model. Compare this to `10-20` clicks and `5 minutes` with the _EPC on Steroids`
