@@ -1,6 +1,7 @@
 >
 >   * [Q1. What are the practical limits for EPC on Steroids when uploading records in bulk?](#q1-what-are-the-practical-limits-for-epc-on-steroids-when-uploading-records-in-bulk)
 >   * [Q2. Why my products show "Attempt to de-reference null" error in Vlocity Product Console?](#q2-why-my-products-show-attempt-to-de-reference-null-error-in-vlocity-product-console)
+>   * [Q3. I started the process but the progress bar does not move a bit](#q3-i-started-the-process-but-the-progress-bar-does-not-move-a-bit)
 >
 
 #### Q1. What are the practical limits for EPC on Steroids when uploading records in bulk?
@@ -26,4 +27,9 @@ Once done:
 4. From the taskbar, choose _Catalog Scripts_ > _EPC Jobs_ > _Regenerate Object Types Layouts_  
 
 This is somewhat a time-consuming operation (executed asynchronously), so allow some time to see results in the Vlocity  Product Console
+
+#### Q3. I started the process but the progress bar does not move a bit
+Google Apps Script is now supported by the V8 runtime that powers Chrome and Node.js (https://developers.google.com/apps-script/guides/v8-runtime). The _EPC on Steroids_ project was recently migrated to the new runtime and some side-effects may pop up here an there (we try to spot and fix them as soon as possible). One particular problem was that some scripts were failing with the _PERMISSION_DENIED_ error code. That is why the progress bar is not moving - it can't retrieve the progress state.
+
+The solution that worked for a good number of users is to log out from your Google account and log in back.
 
