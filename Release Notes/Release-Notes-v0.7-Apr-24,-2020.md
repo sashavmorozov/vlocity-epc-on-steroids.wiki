@@ -28,13 +28,13 @@ No changes to the installation instructions. You can follow the same process to 
 ### Capability: Ability to upload non-offer specification from a separate tabs 
 We physically separated commercial offerings and specifications (product, service, resource) into individual tabs to stress on the fact that they are different concepts from TMForum SID perspective (even if all of them land in Salesforce Product2 object).
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.6/catalog-entities.png?raw=true" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.7/spec-tabs.png?raw=true" width="1024"></kbd>
 
 ### Capability: Ability to upload product classes 
 Now you can tag product records as "Product Classes" directly from the EPC on Steroids. With product classes, one leverage the beauty of product-based decomposition and orchestration for Vlocity Order Management.
 Currently, this capability is available for the Offerings and Specifications tabs (look for the _Is Class_ column).
 
-<kbd><img src="https://user-images.githubusercontent.com/46906391/78504245-17f00280-776c-11ea-9e77-41a91d4357c5.png" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.7/product-class.png?raw=true" width="1024"></kbd>
 
 ### User Experience: New Vlocity-styled icons
 We got nice new icons for the application!
