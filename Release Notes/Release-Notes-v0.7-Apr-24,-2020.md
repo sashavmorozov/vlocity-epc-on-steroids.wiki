@@ -28,7 +28,7 @@ No changes to the installation instructions. You can follow the same process to 
 ### Capability: Ability to upload non-offer specification from a separate tabs 
 We physically separated commercial offerings and specifications (product, service, resource) into individual tabs to stress on the fact that they are different concepts from TMForum SID perspective (even if all of them land in Salesforce Product2 object).
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.7/spec-tabs.png?raw=true" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.7/specs-tabs.png?raw=true" width="1024"></kbd>
 
 ### Capability: Ability to upload product classes 
 Now you can tag product records as "Product Classes" directly from the EPC on Steroids. With product classes, one leverage the beauty of product-based decomposition and orchestration for Vlocity Order Management.
@@ -39,12 +39,12 @@ Currently, this capability is available for the Offerings and Specifications tab
 ### User Experience: New Vlocity-styled icons
 We got nice new icons for the application!
 
-<kbd><img src="https://user-images.githubusercontent.com/46906391/78504245-17f00280-776c-11ea-9e77-41a91d4357c5.png" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.7/new-icons.png?raw=true" width="1024"></kbd>
 
 ### User Experience: Advance process management experience
 We made improvements to user experience for long operations like loading hundreds of records. You now can precisely follow the process and track the results for each step. See the status report to get a complete overview of the loading process
 
-<kbd><img src="https://user-images.githubusercontent.com/46906391/78504245-17f00280-776c-11ea-9e77-41a91d4357c5.png" width="1024"></kbd>
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/release-notes/v0.7/status-report.png?raw=true" width="1024"></kbd>
 
 # Bug Fixes
 - A bucket of small fixes and improvements
