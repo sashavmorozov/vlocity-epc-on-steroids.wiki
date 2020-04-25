@@ -63,8 +63,8 @@ The logging approach was improved to provide better log accessibility and comple
 
 # Documentation
 
-### New Home Wiki Page and Key KNowledge Articles
-We made a simple wiki-home page to help users to navigate through the documentation. Check the content for quick links to installation instructions, instructions on uploading and downloading data, running EPC jobs, etc. Not everything is ready but the way how documentation is managed is fundamentally changed. This will be a significant focus in coming releases.
+### New Home Wiki Page and Key Knowledge Articles
+We made a simple [wiki-home page](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki) to help users to navigate through the documentation. Check the content for quick links to installation instructions, instructions on uploading and downloading data, running EPC jobs, etc. Not everything is ready but the way how documentation is managed is fundamentally changed. This will be a significant focus in coming releases.
 
 If you want to contribute to documentation - help will be much appreciated.
 
