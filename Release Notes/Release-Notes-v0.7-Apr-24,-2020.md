@@ -12,7 +12,7 @@
 >
 
 # Summary
-Sadly, this release unnecessarily stuck in the pipeline for a good extra month. However, better late than never. This release brings a number of usability and stability improvements. We made sure that the application leverages the most current platform capabilities (no, this is not about Lightning Web Components). The application was migrated to [Chrome V8 runtime framework](https://developers.google.com/apps-script/guides/v8-runtime) and [Bootstrap 4.4](https://getbootstrap.com/docs/4.4/). 
+Sadly, this release unnecessarily stuck in the pipeline for a good extra month. However, better late than never. This release brings a number of usability and stability improvements. We made sure that the application leverages the most current platform capabilities (no, this is not about Lightning Web Components). The foundation work was done to prepare the application to be migrated to [Chrome V8 runtime framework](https://developers.google.com/apps-script/guides/v8-runtime) and [Bootstrap 4.4](https://getbootstrap.com/docs/4.4/). Do not enable Chrome V8 for the scripts just yet (check [FAQ](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Support.-FAQ#q4-should-i-enable-v8-runtime-for-epc-on-steroids) for more details) 
 
 We also physically separated commercial offerings and specifications (product, service, resource) into individual tabs to stress on the fact that they are different concepts from TMForum SID perspective (even if all of them land in Salesforce Product2 object).
 
@@ -50,10 +50,6 @@ We made improvements to user experience for long operations like loading hundred
 - A bucket of small fixes and improvements
 
 # Improvements
-### Platform: Application migration to Chrome V8 runtime framework  
-Google Apps Script is now supported by the V8 runtime that powers Chrome and Node.js (https://developers.google.com/apps-script/guides/v8-runtime). The EPC on Steroids project was recently migrated to the new runtime and some side-effects may pop up here and there (we try to spot and fix them as soon as possible).
-
-Check the [FAQ](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Support.-FAQ#q3-i-started-the-process-but-the-progress-bar-does-not-move-a-bit) if you experiencing issues running the application.
 
 ### Platform: Application migration to Bootstrap 4.4  
 The latest styles and capabilities from the Bootstrap framework are now available for the _EPC on Steroids_.
