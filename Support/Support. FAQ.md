@@ -1,7 +1,8 @@
 >
 >   * [Q1. What are the practical limits for EPC on Steroids when uploading records in bulk?](#q1-what-are-the-practical-limits-for-epc-on-steroids-when-uploading-records-in-bulk)
 >   * [Q2. Why my products show "Attempt to de-reference null" error in Vlocity Product Console?](#q2-why-my-products-show-attempt-to-de-reference-null-error-in-vlocity-product-console)
->   * [Q3. I started the process but the progress bar does not move a bit](#q3-i-started-the-process-but-the-progress-bar-does-not-move-a-bit)
+>   * [Q3. I started the process but the progress bar does not move a bit](#q3-i-started-the-process-but-the-progress-bar-does-not-move-a-bit-for-future-use)
+>   * [Q4. Should I enable V8 runtime for EPC on Steroids?](#q4-should-i-enable-v8-runtime-for-epc-on-steroids)
 >
 
 #### Q1. What are the practical limits for EPC on Steroids when uploading records in bulk?
@@ -28,8 +29,18 @@ Once done:
 
 This is somewhat a time-consuming operation (executed asynchronously), so allow some time to see results in the Vlocity  Product Console
 
-#### Q3. I started the process but the progress bar does not move a bit
+#### Q3. I started the process but the progress bar does not move a bit [FOR FUTURE USE]
 Google Apps Script is now supported by the V8 runtime that powers Chrome and Node.js (https://developers.google.com/apps-script/guides/v8-runtime). The _EPC on Steroids_ project was recently migrated to the new runtime and some side-effects may pop up here an there (we try to spot and fix them as soon as possible). One particular problem was that some scripts were failing with the _PERMISSION_DENIED_ error code. That is why the progress bar is not moving - it can't retrieve the progress state.
 
 The solution that worked for a good number of users is to log out from your Google account and log in back.
 
+#### Q4. Should I enable V8 runtime for EPC on Steroids?
+
+No, not yet. Although Google Apps Script is now supported by the V8 runtime that powers Chrome and Node.js (https://developers.google.com/apps-script/guides/v8-runtime), we observed a number of issues that significantly impact the application functionality. The V8 definitely enables cool new features but it breaks some of the app functions, so, until further notice - do not enable V8 for the application.
+
+Here is a couple of affected places:
+1. The application generates an invalid callback URL, so you won't be able to easily connect the app to your Salesforce organization
+2. You may see the loading process started but the progress bar does not move a bit
+3. Connection configuration settings are not updated
+
+For the current version (0.7 and earlier), simply dismiss the notification banner suggesting you to switch to V8. If you happened to enable V8, open _Tools_ > _Script editor_ and disable it in _Run_ > _Disable new App Script runtime powered by Chrome V8_. Refreshing the tab with the EPC on Steroids spreadsheet would be a little final touch
