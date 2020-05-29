@@ -41,7 +41,7 @@ First and foremost, the application should be properly installed and configured.
 For non-foundational entities, the loading process can be though of as:
  1. Loading **atomic entities**: the entities representing atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
 
- 2. Loading **relationship entities** further enrich definitions of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
+ 2. Loading **relationship entities** that further enrich definitions of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
 
 ### Offerings
  - Offerings
