@@ -1,11 +1,10 @@
 >
+> * [EOS Setup](#eos-setup)
 > * [Foundation Entities](#foundation-entities)
-> * [Atomic Entities: Offerings and Other Specifications](#atomic-entities-offerings-and-other-specifications)
-> * [Relationship Entities: Relationships for Offerings and Other Specifications](#relationship-entities-relationships-for-offerings-and-other-specifications)
-> * [Atomic Entities: Promotions](#atomic-entities-promotions)
-> * [Relationship Entities: Relationships for Promotions](#relationship-entities-relationships-for-promotions)
-> * [Atomic Entities: Order Management (for future use)](#atomic-entities-order-management-for-future-use)
-> * [Relationship Entities: Relationships for Order Management](#relationship-entities-relationships-for-order-management)
+> * [Offerings](#offerings)
+> * [Promotions](#promotions)
+> * [Digital Commerce](#digital-commerce)
+> * [Order Management](#order-management)
 > * [Others](#others)
 >
 
@@ -19,72 +18,53 @@ This reasonably puts a question: if one starts from scratch, what is the right s
 > If some pre-requisite entities are missing, the upload process can still (_technically_) be marked as successful even if no records have been created. Where possible, the _EPC on Steroids_ application detects that a particular loading process did not create an expected number of records and shows a warning to a user.
 >
 
-In this article, we share a _suggested_ sequence of steps to load artifacts from the _EPC on Steroids_ spreadsheet into Vlocity EPC. The steps are grouped into **stages** (steps within a particular stage can be executed in any order). Some steps of the process can be omitted if not applicable to your case.
+In this article, we share a _suggested_ sequence of steps to load artifacts from the _EPC on Steroids_ spreadsheet into Vlocity EPC. The steps are grouped into **stages** (steps within a particular stage can be executed in any order). We, nevertheless, provided some recommended sequence. Some steps of the process can be omitted if not applicable to your case.
 
 The suggested process structure is schematically illustrated below. Use this diagram as a reference and tailor the process to your environment and requirements.
 
 <kbd><a target="_blank" href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true" width="512"></a></kbd>
 
-A similar process flow is also available in the _EPC on Steroids_ spreadsheet for your reference.
+A similar process flow is also available in the _EPC on Steroids_ spreadsheet for your reference. You can use this diagram to follow the process and tick off the boxes which are completed.
+
+### EOS Setup
+First and foremost, the application should be properly installed and configured. For the details on the application installation and configuration, please refer to <a target="_blank" href="https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions>Installation Instructions</a>
 
 ### Foundation Entities
-**Foundation entities** are the entities that do not have any pre-requisites and can be uploaded into Vlocity EPC on their own (unless explicitly mentioned, e.g. picklist values require picklists to be defined first).
+**Foundation entities** are the entities that do not have any pre-requisites and can be uploaded into Vlocity EPC on their own (unless explicitly mentioned, e.g. picklist values require picklists to be defined first). These entities, among others, include:
+ - Object types
+ - Attribute categories
+ - Attributes
+ - Picklists
+ - Picklist values
+ - etc.
 
-* Object Types
+For non-foundational entities, the loading process can be though of as:
+ 1. Loading **atomic entities**: the entities representing atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
 
-* Picklists
-  * Picklist Values (requires picklists uploaded first)
+ 2. Loading **relationship entities** further enrich definitions of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
 
-* Attribute Categories
-  * Attributes (requires attribute categories uploaded first; may require picklists uploaded first)
+### Offerings
+ - Offerings
+ - Offerings Structure
+ - Attribute Assignments
+ - etc.
 
-* Pricelists
-  * Pricelist Elements-Charges (requires pricelists uploaded first)
-  * Pricelist Elements-Adjustments (requires pricelists uploaded first)
-  * Time Plans (requires pricelists uploaded first)
-  * Time Policies (requires pricelists uploaded first)
+### Promotions
+ - Promotions
+ - Promotion Assignments
+ - etc.
 
-### Atomic Entities: Offerings and Other Specifications
+### Digital Commerce
+ - Catalogs
+ - Catalogs Hierarchies
+ - Catalog to Product Relationships
+ - etc.
 
-**Atomic entities** are the entities representing atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
-
-* Offerings
-
-### Relationship Entities: Relationships for Offerings and Other Specifications
-
-**Relationship entities** further enrich definitions of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
-
-* Attribute-to-Object Type Assignments
-* Offerings Structure
-* Attribute Assignments
-* Pricing-Pricelist Entries
-
-### Atomic Entities: Promotions
-
-**Atomic entities** are the entities representing atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
-
-* Promotions
-
-### Relationship Entities: Relationships for Promotions
-
-**Relationship entities** further enrich definitions of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
-
-* Promotion Assignments
-
-### Atomic Entities: Order Management (for future use)
-
-**Atomic entities** are the entities representing atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
-
-* Product and Service Specifications
-* Manual Queues
-* Systems
-  * System Interfaces
-
-### Relationship Entities: Relationships for Order Management
-
-**Relationship entities** further enrich the definition of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
-
-* Decomposition Relationships
+### Order Management
+ - Specifications
+ - Specs Structure
+ - Specs Attribute Assignments
+ - etc. 
 
 ### Others
 
