@@ -5,7 +5,7 @@
 > * [Promotions](#promotions)
 > * [Digital Commerce](#digital-commerce)
 > * [Order Management](#order-management)
-> * [Others](#others)
+> * [Final Touch and Ad-Hoc](#final-touch-and-ad-hoc)
 >
 
 The _EPC on Steroids_ application allows catalog design and configuration teams to upload a number of different artifacts from the spreadsheet into the Vlocity EPC. Some of these artifacts are fundamental and can be loaded into the Vlocity EPC independently (e.g. definitions for object types, attributes, picklists, etc.), while others need some supporting entities uploaded as pre-requisites (e.g. definitions of promotion assignments require both promotions and offerings definitions uploaded first). 
@@ -22,7 +22,7 @@ In this article, we share a _suggested_ sequence of steps to load artifacts from
 
 The suggested process structure is schematically illustrated below. Use this diagram as a reference and tailor the process to your environment and requirements.
 
-<kbd><a target="_blank" href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true" width="512"></a></kbd>
+<a target="_blank" href="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true"><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/user-guide/uploading-sequence/eos-uploading-sequence.png?raw=true"></a>
 
 A similar process flow is also available in the _EPC on Steroids_ spreadsheet for your reference. You can use this diagram to follow the process and tick off the boxes which are completed.
 
@@ -38,8 +38,8 @@ First and foremost, the application should be properly installed and configured.
  - Picklist values
  - etc.
 
-For non-foundational entities, the loading process can be though of as:
- 1. Loading **atomic entities**: the entities representing atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
+For non-foundational entities, the loading process can be thought of as:
+ 1. Loading **atomic entities** that represent atomic business artifacts (things) in the Vlocity catalog. Such entities typically rely on foundation entities.
 
  2. Loading **relationship entities** that further enrich definitions of atomic entities by stitching together related entities. Such entities rely on atomic entities that should be uploaded first.
 
@@ -66,6 +66,6 @@ For non-foundational entities, the loading process can be though of as:
  - Specs Attribute Assignments
  - etc. 
 
-### Others
+### Final Touch and Ad-Hoc
 
 Once data is uploaded into the Vlocity EPC, you will need to execute catalog maintenance jobs and other tweaks that you have on your project
