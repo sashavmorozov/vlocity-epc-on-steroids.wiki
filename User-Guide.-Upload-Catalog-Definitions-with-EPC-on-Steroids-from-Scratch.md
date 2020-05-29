@@ -27,7 +27,7 @@ The suggested process structure is schematically illustrated below. Use this dia
 A similar process flow is also available in the _EPC on Steroids_ spreadsheet for your reference. You can use this diagram to follow the process and tick off the boxes which are completed.
 
 ### EOS Setup
-First and foremost, the application should be properly installed and configured. For the details on the application installation and configuration, please refer to <a target="_blank" href="https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions>Installation Instructions</a>
+First and foremost, the application should be properly installed and configured. For the details on the application installation and configuration, please refer to the <a target="_blank" href="https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions">Installation Instructions</a>
 
 ### Foundation Entities
 **Foundation entities** are the entities that do not have any pre-requisites and can be uploaded into Vlocity EPC on their own (unless explicitly mentioned, e.g. picklist values require picklists to be defined first). These entities, among others, include:
