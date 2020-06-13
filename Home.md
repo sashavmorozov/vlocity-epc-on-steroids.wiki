@@ -4,6 +4,7 @@
    1. [Use Cases](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Getting-Started.-Use-Cases)
    1. Quick Start
    1. Upgrading
+   1. [Early Adopters Note](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Getting-Started.-Early-Adopters-Note)
 
 2. INSTALLATION
    1. [Installation Instructions](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions)
