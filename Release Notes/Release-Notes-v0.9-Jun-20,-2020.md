@@ -20,11 +20,11 @@
 
 # Summary
 
-This release further improves catalog design documentation process and introduces a couple of functional capabilities. On top of that, a small bucket of fixes was done based on feedback from early adopters. Feedback matters. We are moving closer to bring the application to wider group of users.
+This release further improves the catalog design documentation process and introduces a couple of functional capabilities. On top of that, a small bucket of fixes was done based on feedback from early adopters. Feedback matters. We are moving closer to bring the application to a wider group of users.
 
 If you are interested in bringing the app to your projects, see the [notes for early adopters](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Getting-Started.-Early-Adopters-Note) 
 
-Also, nice news on the perfomance front. The original 6 minutes execution limit for a single data upload process was lifted to 30 minutes (for G Suite Business license). With the G Suite Business license you can upload far more than 5K records in a single run. It will take a while though. With the Consumer or G Suite Free edition, you will be limited by the original 6 minutes execution time per script. For further details, see https://developers.google.com/apps-script/guides/services/quotas
+Also, nice news on the performance front. The original 6 minutes execution limit for a single data upload process was lifted to 30 minutes (for G Suite Business license). With the G Suite Business license, you can upload far more than 5K records in a single run. It will take a while though. With the Consumer or G Suite Free edition, you will be limited by the original 6 minutes execution time per script. For further details, see https://developers.google.com/apps-script/guides/services/quotas
 
 
 # Installation Instructions
@@ -68,7 +68,7 @@ Since codes are used to uniquely identify a record in Salesforce when upserting 
 - Vlocity Attribute are not tagged as "assigned to Product object"
 
 # Improvements
-- Entity code generation formula was further fine-tuned to remove trailing "_" symbols, improve support of "-" symbol and read entity code prefix from the Settings tab
+- Entity code generation formula was further fine-tuned to remove trailing "_" symbols, improve the support of "-" symbol and read entity code prefix from the Settings tab
 - Now you can check offers or specs with standard checkboxes and initiate the JSON regeneration process
 
 # Documentation
