@@ -65,7 +65,7 @@ Since codes are used to uniquely identify a record in Salesforce when upserting 
 
 # Bug Fixes
 - Vlocity Attribute Display Sequence support
-- Vlocity Attribute are not tagged as "assigned to Product object"
+- Vlocity Attribute is not tagged as "assigned to Product object"
 
 # Improvements
 - Entity code generation formula was further fine-tuned to remove trailing "_" symbols, improve the support of "-" symbol and read entity code prefix from the Settings tab
