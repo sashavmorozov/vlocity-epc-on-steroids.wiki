@@ -44,3 +44,6 @@ Here is a couple of affected places:
 3. Connection configuration settings are not updated
 
 For the current version (0.7 and earlier), simply dismiss the notification banner suggesting you to switch to V8. If you happened to enable V8, open _Tools_ > _Script editor_ and disable it in _Run_ > _Disable new App Script runtime powered by Chrome V8_. Refreshing the tab with the EPC on Steroids spreadsheet would be a little final touch
+
+#### Q5. Picklist values show up properly in EPC but an empty dropdown is shown when I configure a quote/order
+(Currently internal) This is a fix: https://vlocity.atlassian.net/wiki/spaces/COM/pages/581927755/FixPicklistValuesUpdateJSON+Utility  
