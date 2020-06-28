@@ -48,4 +48,22 @@ For the current version (0.7 and earlier), simply dismiss the notification banne
 #### Q5. Picklist values show up properly in EPC but an empty dropdown is shown when I configure a quote/order
 <kbd><img src="https://user-images.githubusercontent.com/46906391/85793946-16642400-b736-11ea-9f9d-2acf5ca7722b.png" width=512px/></kbd>  
 
-(Currently internal) This is a fix: https://vlocity.atlassian.net/wiki/spaces/COM/pages/581927755/FixPicklistValuesUpdateJSON+Utility  
+
+(Currently internal)
+This is not an issue of EPC on Steroids but rather comes from Vlocity EPC. Here is a fix: https://vlocity.atlassian.net/wiki/spaces/COM/pages/581927755/FixPicklistValuesUpdateJSON+Utility
+Once you get the necessary classes from the link above, run the following script as anonymous Apex:
+
+```js
+Boolean refreshProdsJSONAttr = true;
+List<Id> productIds = new List<Id>();
+List<String> productCodes = new List<String> {
+    'VEPC_OFFERING_PRODUCT_CODE_YOU_NEED_TO_FIX_1',
+    'VEPC_OFFERING_PRODUCT_CODE_YOU_NEED_TO_FIX_2',
+    'VEPC_OFFERING_PRODUCT_CODE_YOU_NEED_TO_FIX_3'
+};
+
+for (Product2 prod : [select Id from Product2 where vlocity_cmt__ObjectTypeId__c != null and ProductCode in :productCodes]) {
+    productIds.add(prod.Id);
+}
+Database.executeBatch(new FixPicklistValuesUpdateJSON(productIds, refreshProdsJSONAttr));
+```  
