@@ -23,7 +23,8 @@ The installation process consists of the following activities:
 1. Install _Vlocity DX_ on your local machine. You can use [this link](http://vlocity.s3-website-us-east-1.amazonaws.com/electron/index.html) to get the latest Vlocity DX release distributive
 2. Download the latest available version of the application (zip) from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project. The description of each release includes a link to a corresponding _EPC on Steroids_ Google spreadsheet   
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/download-assets/step_1.png?raw=true" width="512"></kbd>
+![image](https://user-images.githubusercontent.com/46906391/87883711-73878880-ca09-11ea-91b0-949d2645175c.png)
+
 
 >  
 > Note: The structure and automation scripts in the EPC on Steroids Google spreadsheet may change, so older versions of the spreadsheet may not support certain functions introduced in newer versions EPC on Steroids. Make sure you use compatible versions of the Salesforce-side artifacts (the backend) and the Google Spreadsheet-side artifacts (the frontend)
@@ -53,11 +54,12 @@ A _connected application_ artifact is required to enable communication between t
 | 6  | Callback URL               | https://stub.dub                 |
 | 7  | Selected OAuth Scopes      | Full access (full), Perform requests on your behalf at any time (refresh_token, offline_access)     |
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/create-connected-app/step_1.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87883758-d711b600-ca09-11ea-87ee-e6b2b8d40007.png)
 
 4. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later. Make sure you do not accidentally copy any space or newline symbols  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/create-connected-app/step_2.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87883824-53a49480-ca0a-11ea-86e2-de29ffc64e73.png)
+   
 
 5. In the _EPS on Steroids_ connected application, click the _Manage_ button
 6. Verify that the following fields are set up as listed below   
@@ -69,7 +71,8 @@ A _connected application_ artifact is required to enable communication between t
 | 3  | Refresh Token Policy       | Refresh token is valid until revoked    |
 
    
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/create-connected-app/step_3.png?raw=true" width="512"></kbd> 
+![image](https://user-images.githubusercontent.com/46906391/87883847-80f14280-ca0a-11ea-8967-b52dece44856.png)
+ 
 
 7. If not, click the _Edit Policies_ button and update the fields accordingly   
 
