@@ -214,25 +214,29 @@ All set. The spreadsheet business logic is up and running and the authorization 
 
 4. You will be redirected to a page requesting you to authorize access to Salesforce data from the Spreadsheet application. The process will automatically pick up the Salesforce organization you are currently working at (the one you are logged in if any)  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_2.png?raw=true" width="512"></kbd>   
+<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_2.png?raw=true" width="256"></kbd>   
 
 5. Once authorized, you will be redirected to the authorization confirmation page  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_3.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87884967-6f139d80-ca12-11ea-8191-5a04bf69e3ae.png)
+   
 
 ## Data Loading Test Run
 1. Open the _EPC on Steroids_ spreadsheet
 2. Check (tick) one of the rows in the Offerings tab  
   
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_1.png?raw=true" width="512"></kbd>     
+![image](https://user-images.githubusercontent.com/46906391/87884955-4a1f2a80-ca12-11ea-9f07-88d8ce48e8d3.png)
+     
 
-4. From the menu bar, choose _Catalog Scripts_ > Load only checked rows to Vlocity EPC_  
+4. From the menu bar, choose _Catalog Scripts_ > _Load only checked rows to Vlocity EPC_  
   
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_2.png?raw=true" width="512"></kbd>     
+![image](https://user-images.githubusercontent.com/46906391/87884937-20fe9a00-ca12-11ea-9376-348e314b0fbc.png)
+     
 
 5. Once the process is completed, look up the created record in the target Salesforce organization  
   
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/data-load-test/step_3.png?raw=true" width="512"></kbd>     
+![image](https://user-images.githubusercontent.com/46906391/87885028-f06b3000-ca12-11ea-97dc-d3210ef1db8f.png)
+    
 
 
 
