@@ -185,11 +185,13 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 1. Go to _Setup_ > _Apps_ > _App Manager_
 2. Chose the **View** operation for the _EPC on Steroids_ connected application  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_5.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87884454-92d4e480-ca0e-11ea-9b0d-59675c2ed444.png)
+   
 
 3. Put the Callback URL from the previous step into the `Callback URL` field of the connected application. This is required to set up the authorization process  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_6.png?raw=true" width="512"></kbd>     
+![image](https://user-images.githubusercontent.com/46906391/87884733-c9abfa00-ca10-11ea-9caf-790682513f8a.png)
+     
 
 >
 > The changes to a connected app may take 2-10 minutes to settle. A good moment to have a coffee ☕
@@ -207,7 +209,8 @@ All set. The spreadsheet business logic is up and running and the authorization 
 2. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Connect to Salesforce_
 3. In the opened dialog, click the `Authorize` button  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/authorization-test/step_1.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87884809-25768300-ca11-11ea-8456-71a7478dcd6f.png)
+   
 
 4. You will be redirected to a page requesting you to authorize access to Salesforce data from the Spreadsheet application. The process will automatically pick up the Salesforce organization you are currently working at (the one you are logged in if any)  
 
@@ -234,11 +237,6 @@ All set. The spreadsheet business logic is up and running and the authorization 
 
 
 ## Other Notes
-
-## Dependencies
-The _EPC on Steroids_ application includes a set of generic functions to manipulate with Vlocity catalog data structures (including maintenance functions). As an example, one can regenerate the infamous `JSON_Attribute__c` field for a given product record; or regenerate UI layouts for a given object type. These functions are not specific for the _EPC on Steroids_ toolkit and are defined in a separate repository, Vlocity Utilities, with other common useful functions.
-
-To use all automation capabilities, you need to install Vlocity Utilities as well (https://github.com/sashavmorozov/vlocity-utilities)
 
 ## Potential Deployment Issues
 Refer to the [Typical Installation Issues](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Typical-Installation-Issues) article if you face issues during the installation process
