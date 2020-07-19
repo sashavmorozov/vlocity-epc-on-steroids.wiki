@@ -86,7 +86,8 @@ A _connected application_ artifact is required to enable communication between t
 1. Unpack the downloaded application package to a preferred location on your local machine
 2. Configure _Vlocity DX_ to use the selected location as `Source` and your Salesforce organization as `Target`  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_1.png?raw=true" width="512"></kbd>
+![image](https://user-images.githubusercontent.com/46906391/87883888-d2013680-ca0a-11ea-8212-ae0b88b9300c.png)
+
 
 2. Configure Vlocity DX project to process 
  - Vlocity types:
@@ -97,23 +98,27 @@ A _connected application_ artifact is required to enable communication between t
     - CustomField
     - Profile
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_2.png?raw=true" width="512"></kbd>
+![image](https://user-images.githubusercontent.com/46906391/87883934-20aed080-ca0b-11ea-87d3-aabc28004858.png)
+
 
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)  
 
 4. Choose all artifacts in the source and click the `Migrate with Dependencies` button  
   
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_3.png?raw=true" width="512"></kbd> 
+![image](https://user-images.githubusercontent.com/46906391/87884022-a6328080-ca0b-11ea-8978-f56fc26b4219.png)
+ 
 
 5. Wait while Vlocity DX deploys source artifacts to the target environment. This can take some time  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_4.png?raw=true" width="512"></kbd>
+![image](https://user-images.githubusercontent.com/46906391/87884048-ce21e400-ca0b-11ea-8fcc-b3ec553e74eb.png)
+
 
 6. Check that all source artifacts are tagged as `Migrated`  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/deploy-eos/step_5.png?raw=true" width="512"></kbd>
+![image](https://user-images.githubusercontent.com/46906391/87884080-ff021900-ca0b-11ea-830f-70efd4214b2c.png)
 
-6. This part of the installation is considered complete
+
+6. This part of the installation is considered complete. If you observed some deployment errors, please refer to the FAQ for typical installation issues
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
 1. Open the latest compatible version of the _EPC on Steroids_ spreadsheet using a preferred browser. Every _EPC on Steroids_ release has a reference to a corresponding spreadsheet artifact. Look for a link in the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project   
