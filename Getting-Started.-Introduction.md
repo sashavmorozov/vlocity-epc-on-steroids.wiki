@@ -29,7 +29,7 @@ Depading on what your role is, you may find additional value from the toolkit. C
 
 ## Benchmark
 
-We ran a simple scenario to use as a benchmark and count the number of clicks required to configure a simple product offering for iPhone 11 Pro Max. Turns out, when starting from scratch, a catalog implementation engineer has to make `~100-200` clicks and `1-2h` to set up the model. Compare this to `10-20` clicks and `5 minutes` with the _EPC on Steroids`
+We ran a simple scenario to use as a benchmark and count the number of clicks required to configure a simple product offering for iPhone 11 Pro Max. Turns out, when starting from scratch, a catalog implementation engineer has to make `500` clicks and `30 minutes` to set up the model. Compare this to `150` clicks and `15 minutes` with the _EPC on Steroids`
 
 For more information on the benchmark test, refer to [iPhone 11 Pro Max Configuration Benchmark](https://google.com)
 
