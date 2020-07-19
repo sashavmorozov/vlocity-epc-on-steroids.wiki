@@ -123,16 +123,18 @@ A _connected application_ artifact is required to enable communication between t
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
 1. Open the latest compatible version of the _EPC on Steroids_ spreadsheet using a preferred browser. Every _EPC on Steroids_ release has a reference to a corresponding spreadsheet artifact. Look for a link in the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project   
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/download-assets/step_1.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87883711-73878880-ca09-11ea-91b0-949d2645175c.png)   
 
 
 2. Copy the template spreadsheet following _File_ > _Make a Copy_ in the menu bar  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_1.png?raw=true" width="512"></kbd>  
+![image](https://user-images.githubusercontent.com/46906391/87884129-7f287e80-ca0c-11ea-81de-6432b783510a.png)
+  
 
 3. Specify the target name and location for your spreadsheet  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/copy-spreadsheet/step_2.png?raw=true" width="512"></kbd>  
+![image](https://user-images.githubusercontent.com/46906391/87884173-d2023600-ca0c-11ea-8328-14428b15a341.png)
+  
 
 Almost set. The spreadsheet is copied over together with an associated script project, a little touch will be required closer to the end of the process.
 
@@ -148,23 +150,30 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 > If you are running a script for the first time, you may be asked to authorize the script to run. Follow the wizard's instructions  
 >
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_1.png?raw=true" width="512"></kbd>   
+![image](https://user-images.githubusercontent.com/46906391/87884217-32917300-ca0d-11ea-8fd7-8ab8dd995610.png)
+   
 
 
 2. Use the previously generated `Consumer Key` and `Customer Secret` values to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_2.png?raw=true" width="512"></kbd>
+![image](https://user-images.githubusercontent.com/46906391/87884247-61a7e480-ca0d-11ea-9732-14aea35680b9.png)
+
 
 3. In the menu bar, choose _Tools_ > _Script editor_
+>
+> If you are suggested to enable the new Apps Script runtime powered by Chrome V8, dismiss this pop-up. There is a couple of functions that do not run as expected in the new runtime.
+>
 4. In the script editor menu bar, choose _Publish_ > _Deploy as webapp..._ 
-5. Click the `Update` button  
+5. Keep the default values in the form and click the `Update` button  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_3.png?raw=true" width="512"></kbd> 
+![image](https://user-images.githubusercontent.com/46906391/87884301-f1e62980-ca0d-11ea-9872-50d63cee7073.png)
+ 
 
 6. Return to the spreadsheet. You may close the Script editor, we will not need it anymore
 7. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Get Callback URL_  
 
-<kbd><img src="https://github.com/sashavmorozov/github-content/blob/master/vlocity-epc-on-steroids/installation-instructions/connect-spreadsheet-sfdc/step_4.png?raw=true" width="512"></kbd>  
+![image](https://user-images.githubusercontent.com/46906391/87884330-3c67a600-ca0e-11ea-8cea-8a0fb093b43b.png)
+  
 
 8. Copy the returned URL and paste it into a text editor. We will need it a bit later when setting up security settings in Salesforce
 
