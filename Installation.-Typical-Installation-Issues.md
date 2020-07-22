@@ -36,7 +36,7 @@ We also saw some situations when the connection could not be established due to 
 
 ### Deployment Process in Vlocity DX Fails with the "Expected file at path: ..." Error
 
-We saw Vlocity DX sometimes failing with an error like 
+We saw a deployment process in Vlocity DX sometimes fails with an error like 
 ```
 **Expected file at path**: <some-long-path-string>\salesforce_sfdx\main\default\classes\<some-class-name>
 ```
