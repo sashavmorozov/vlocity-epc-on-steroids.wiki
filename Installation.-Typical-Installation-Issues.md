@@ -5,7 +5,7 @@
 >   * [Invalid Callback URL](#invalid-callback-url)
 >   * [Invalid Client ID](#invalid-client-id)
 >   * [IP Filtering and Other Network Settings](#ip-filtering-and-other-network-settings)
->   * [Deployment Process in Vlocity DX Fails with the "Expected file at path: ..." Error](#deployment-process-in-vlocity-dx-fails-with-the--expected-file-at-path----error)
+>   * [Deployment Process in Vlocity DX Fails with the "Expected file at path: ..." Error](#deployment-process-in-vlocity-dx-fails-with-the-expected-file-at-path--error)
 >   * [Anything Else](#anything-else)
 > 
 
