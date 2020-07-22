@@ -1,3 +1,14 @@
+> 
+> - [Purpose](#purpose)
+> - [Installation Issues](#installation-issues)
+>   * [Too Many Applications or Fields Already Created](#too-many-applications-or-fields-already-created)
+>   * [Invalid Callback URL](#invalid-callback-url)
+>   * [Invalid Client ID](#invalid-client-id)
+>   * [IP Filtering and Other Network Settings](#ip-filtering-and-other-network-settings)
+>   * [Deployment Process in Vlocity DX Fails with the "Expected file at path: ..." Error](#deployment-process-in-vlocity-dx-fails-with-the--expected-file-at-path----error)
+>   * [Anything Else](#anything-else)
+> 
+
 ## Purpose
 This article covers typical issues you may face during the installation process. 
 
@@ -17,13 +28,13 @@ You may see issues with the authorization process if you try to authorize the ap
 
 ### Invalid Client ID
 
-You may see issues with the authorization process with a message including words like "invalid client id". You need to verify that you properly configured consumer key and secret during connection configuration. Refer to [User Guide. Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization) for more details
+You may see issues with the authorization process with a message including words like "invalid client id". You need to verify that you properly configured the consumer key and secret during connection configuration. Refer to [User Guide. Configure Connection to a Salesforce Organization](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/User-Guide.-Configure-Connection-to-a-Salesforce-Organization) for more details
 
 ### IP Filtering and Other Network Settings
 
-We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Verify that you properly configured connected application policy. Refer to [Installation Instructions](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions#connected-application-configuration) for more details  
+We also saw some situations when the connection could not be established due to IP filtering and other networking/firewall settings. Verify that you properly configured a connected application policy. Refer to [Installation Instructions](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions#connected-application-configuration) for more details  
 
-### Deployment fails with "Expected file at path: ..." error
+### Deployment Process in Vlocity DX Fails with the "Expected file at path: ..." Error
 
 We saw Vlocity DX sometimes failing with an error like 
 ```
