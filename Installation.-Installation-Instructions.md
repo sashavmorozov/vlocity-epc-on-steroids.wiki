@@ -1,3 +1,14 @@
+> 1. [Prerequisites](#prerequisites)
+> 2. [Pre-Deployment Steps](#pre-deployment-steps)
+> 3. [Business Logic Deployment](#business-logic-deployment)
+> 4. [Making a Copy of the _EPC on Steroids_ Spreadsheet](#making-a-copy-of-the--epc-on-steroids--spreadsheet)
+> 5. [Connecting the EPC on Steroids Spreadsheet and the Target Salesforce Organization](#connecting-the-epc-on-steroids-spreadsheet-and-the-target-salesforce-organization)
+> 6. [Connected Application Configuration](#connected-application-configuration)
+> 7. [Authorization Test Run](#authorization-test-run)
+> 8. [Data Loading Test Run](#data-loading-test-run)
+> 9. [Other Notes](#other-notes)
+> 10. [Potential Deployment Issues](#potential-deployment-issues)
+
 The _EPC on Steroids_ includes two key components:
 1. A Google Spreadsheet where the catalog configuration is defined
 2. Business logic residing in Salesforce/Vlocity that allows to create and update Vlocity records
@@ -53,7 +64,7 @@ The installation process consists of the following activities:
 
 4. Choose all artifacts in the source and click the `Migrate with Dependencies` button
 
-> **Important Note** If you already have a previous version of _EPC on Steroids_ on you Salesforce org, make sure you uncheck the connected application _EPC on Steroids_ in Vlocity DX. If the connected application is still checked and you are trying to redeploy it, the installation process will fail. No worries - no damage done. Just uncheck the connected app _EPC on Steroids_ and try one more time
+> **Important Note**: If you already have a previous version of _EPC on Steroids_ on you Salesforce org, make sure you uncheck the connected application _EPC on Steroids_ in Vlocity DX. If the connected application is still checked and you are trying to redeploy it, the installation process will fail. No worries - no damage done. Just uncheck the connected app _EPC on Steroids_ and try one more time
   
 ![image](https://user-images.githubusercontent.com/46906391/87884022-a6328080-ca0b-11ea-8978-f56fc26b4219.png)
  
@@ -65,7 +76,7 @@ The installation process consists of the following activities:
 
 6. Check that all source artifacts are tagged as `Migrated`  
 
-> **Important Note** If you already have a previous version of _EPC on Steroids_ on you Salesforce org, make sure you uncheck the connected application _EPC on Steroids_ in Vlocity DX. If the connected application is still checked and you are trying to redeploy it, the installation process will fail. No worries - no damage done. Just uncheck the connected app _EPC on Steroids_ and try one more time
+> **Important Note**: If you already have a previous version of _EPC on Steroids_ on you Salesforce org, make sure you uncheck the connected application _EPC on Steroids_ in Vlocity DX. If the connected application is still checked and you are trying to redeploy it, the installation process will fail. No worries - no damage done. Just uncheck the connected app _EPC on Steroids_ and try one more time
 
 Refer to [Typical Installation Issues](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Typical-Installation-Issues) if you have issues with this step
 
@@ -107,7 +118,7 @@ The _EPC on Steroids_ application uses the OAuth2.0 authorization protocol to al
 
 ![image](https://user-images.githubusercontent.com/46906391/87883824-53a49480-ca0a-11ea-86e2-de29ffc64e73.png)  
 
-**In the Spreadsheet**:
+**In the Spreadsheet**:  
 For this step, we will need `Consumer Key` and `Customer Secret` values you previously copied to a text editor when configuring a connected application in your Salesforce organization
 
 1. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Configure connection to Salesforce_
