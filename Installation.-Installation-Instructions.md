@@ -25,65 +25,12 @@ The installation process consists of the following activities:
 
 ![image](https://user-images.githubusercontent.com/46906391/87883711-73878880-ca09-11ea-91b0-949d2645175c.png)
 
-
 >  
 > Note: The structure and automation scripts in the EPC on Steroids Google spreadsheet may change, so older versions of the spreadsheet may not support certain functions introduced in newer versions EPC on Steroids. Make sure you use compatible versions of the Salesforce-side artifacts (the backend) and the Google Spreadsheet-side artifacts (the frontend)
 >  
 
-
-## Connected Application Configuration
-A _connected application_ artifact is required to enable communication between the _EPC on Steroids_ spreadsheet (an application running on Google Apps Script) and a Salesforce organization. Use the following instructions to create a new connected application. If you already created a connected application (e.g. as a part of the previous installation), please verify that the application configuration matches the configuration listed below.   
-
->
-> Starting with EPC on Steroids v0.5, the creation of a connected application artifact will become a manual step in the installation process. This was done to address an issue with automated deployment where application redeployment (or application upgrade) was failing because of the way how Salesforce manages uniquely generated keys for (consumer key and secret) for connected applications. 
-> On the bright side, the connected application for EPC on Steroids is very unlikely to change in the future, so this is likely going to be a one-time operation.
->   
-
-**In Salesforce organization:**
-1. Go to _Setup_ > _Apps_ > _App Manager_
-2. Click the _New Connected App_ button
-3. Use the following values to fill the form. If a particular field is not explicitly mentioned in the table below - leave a default value
-
-| #  | Property                   | Value                            |
-| -- | -------------------------- | -------------------------------- |
-| 1  | Connected App Name         | Vlocity EPC on Steroids          |
-| 2  | API Name                   | Vlocity_EPC_on_Steroids          |
-| 3  | Contact Email              | _your email address_             |
-| 4  | Logo Image URL             | https://github.com/sashavmorozov/vlocity-epc-on-steroids/blob/master/resources/icons/icons8-pill-100.png?raw=true |
-| 5  | Enable OAuth Settings      | True (checked)                   |
-| 6  | Callback URL               | https://stub.dub                 |
-| 7  | Selected OAuth Scopes      | Full access (full), Perform requests on your behalf at any time (refresh_token, offline_access)     |
-
-![image](https://user-images.githubusercontent.com/46906391/87883758-d711b600-ca09-11ea-87ee-e6b2b8d40007.png)
-
-4. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later. Make sure you do not accidentally copy any space or newline symbols  
-
-![image](https://user-images.githubusercontent.com/46906391/87883824-53a49480-ca0a-11ea-86e2-de29ffc64e73.png)
-   
-
-5. In the _EPS on Steroids_ connected application, click the _Manage_ button
-6. Verify that the following fields are set up as listed below   
-
-| #  | Property                   | Value                            |
-| -- | -------------------------- | -------------------------------- |
-| 1  | Permitted Users            | All users may self-authorize     |
-| 2  | IP Relaxation              | Relax IP restrictions            |
-| 3  | Refresh Token Policy       | Refresh token is valid until revoked    |
-
-   
-![image](https://user-images.githubusercontent.com/46906391/87883847-80f14280-ca0a-11ea-8967-b52dece44856.png)
- 
-
-7. If not, click the _Edit Policies_ button and update the fields accordingly   
-
->  
-> If you find these settings going against the policies used for your organization - feel free to leave the settings as-is but be prepared to manually vet users and incoming IP addresses.
->  
-
-8. We will need to make a little touch to the connected application a little later, so keep the tab in your browser open   
-
 ## Business Logic Deployment
-1. Unpack the downloaded application package to a preferred location on your local machine
+1. Unpack the downloaded application package to a preferred location on your local machine (e.g. desktop)
 2. Configure _Vlocity DX_ to use the selected location as `Source` and your Salesforce organization as `Target`  
 
 ![image](https://user-images.githubusercontent.com/46906391/87883888-d2013680-ca0a-11ea-8212-ae0b88b9300c.png)
@@ -95,6 +42,7 @@ A _connected application_ artifact is required to enable communication between t
     - IntegrationProcedure
  - Salesforce types:
     - ApexClass
+    - ConnectedApp
     - CustomField
     - Profile
 
@@ -103,7 +51,9 @@ A _connected application_ artifact is required to enable communication between t
 
 3. Wait while Vlocity DX compares configurations of the source (the repository) and the target (the organization)  
 
-4. Choose all artifacts in the source and click the `Migrate with Dependencies` button  
+4. Choose all artifacts in the source and click the `Migrate with Dependencies` button
+
+> **Important Note** If you already have a previous version of _EPC on Steroids_ on you Salesforce org, make sure you uncheck the connected application _EPC on Steroids_ in Vlocity DX. If the connected application is still checked and you are trying to redeploy it, the installation process will fail. No worries - no damage done. Just uncheck the connected app _EPC on Steroids_ and try one more time
   
 ![image](https://user-images.githubusercontent.com/46906391/87884022-a6328080-ca0b-11ea-8978-f56fc26b4219.png)
  
@@ -114,6 +64,11 @@ A _connected application_ artifact is required to enable communication between t
 
 
 6. Check that all source artifacts are tagged as `Migrated`  
+
+> **Important Note** If you already have a previous version of _EPC on Steroids_ on you Salesforce org, make sure you uncheck the connected application _EPC on Steroids_ in Vlocity DX. If the connected application is still checked and you are trying to redeploy it, the installation process will fail. No worries - no damage done. Just uncheck the connected app _EPC on Steroids_ and try one more time
+
+Refer to [Typical Installation Issues](https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Typical-Installation-Issues) if you have issues with this step
+
 
 ![image](https://user-images.githubusercontent.com/46906391/87884080-ff021900-ca0b-11ea-830f-70efd4214b2c.png)
 
@@ -140,6 +95,17 @@ Almost set. The spreadsheet is copied over together with an associated script pr
 
 ## Connecting the EPC on Steroids Spreadsheet and the Target Salesforce Organization
 The _EPC on Steroids_ application uses the OAuth2.0 authorization protocol to allow to securely access and manipulate (push and pull) data stored in the Salesforce organization (e.g. products, attributes, pricing configuration, etc.). 
+
+**In Salesforce organization:**
+1. Go to _Setup_ > _Apps_ > _App Manager_
+2. Chose the **View** operation for the _EPC on Steroids_ connected application  
+
+![image](https://user-images.githubusercontent.com/46906391/87884454-92d4e480-ca0e-11ea-9b0d-59675c2ed444.png)
+   
+
+4. Copy the `Consumer Key` and `Consumer Secret` values and paste them into a text editor. We will need to provide them to the spreadsheet a bit later. Make sure you do not accidentally copy any space or newline symbols. Keep the tab open, we will come back to it shortly  
+
+![image](https://user-images.githubusercontent.com/46906391/87883824-53a49480-ca0a-11ea-86e2-de29ffc64e73.png)  
 
 **In the Spreadsheet**:
 For this step, we will need `Consumer Key` and `Customer Secret` values you previously copied to a text editor when configuring a connected application in your Salesforce organization
@@ -181,6 +147,9 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 > 
 > If requested, authorize the script to execute, follow the provided instructions
 
+## Connected Application Configuration
+A _connected application_ artifact is required to enable communication between the _EPC on Steroids_ spreadsheet (an application running on Google Apps Script) and a Salesforce organization. A connected application is included into the repository, so it will be created as a part of the deployment by Vlocity DX. You will need to just add a final touch to the configuration to make sure the connected application is aware of your spreadsheet.
+
 **In Salesforce organization:**
 1. Go to _Setup_ > _Apps_ > _App Manager_
 2. Chose the **View** operation for the _EPC on Steroids_ connected application  
@@ -192,6 +161,23 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 
 ![image](https://user-images.githubusercontent.com/46906391/87884733-c9abfa00-ca10-11ea-9caf-790682513f8a.png)
      
+4. In the _EPC on Steroids_ connected application, click the _Manage_ button
+5. Verify that the following fields are set up as listed below   
+
+| #  | Property                   | Value                            |
+| -- | -------------------------- | -------------------------------- |
+| 1  | Permitted Users            | All users may self-authorize     |
+| 2  | IP Relaxation              | Relax IP restrictions            |
+| 3  | Refresh Token Policy       | Refresh token is valid until revoked    |
+
+![image](https://user-images.githubusercontent.com/46906391/87883847-80f14280-ca0a-11ea-8967-b52dece44856.png)
+ 
+
+7. If not, click the _Edit Policies_ button and update the fields accordingly   
+
+>  
+> If you find these settings going against the policies used for your organization - feel free to leave the settings as-is but be prepared to manually vet users and incoming IP addresses.
+>
 
 >
 > The changes to a connected app may take 2-10 minutes to settle. A good moment to have a coffee ☕
