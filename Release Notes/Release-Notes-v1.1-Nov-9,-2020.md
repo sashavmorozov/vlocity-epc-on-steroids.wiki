@@ -42,7 +42,7 @@ We've seen people still using v0.5 and this is to help you to benefit from new f
 
 ## Job to fix picklist not showing properly in CPQ app  
 
-This is my favorite. From time to time, Vlocity EPC does not properly update the available picklists in product configuration. Remember finding yourself in a situation when you added a new picklist value but it does not show up properly in Vlocity CPQ no matter how hard you reset the platform cache? Luckily, we have a job that will fix exactly that problem with a single mouse click. Kudos to our **Marco Ungania** for developing the remedy and sharing it with EPC on Steroids users.
+This is my favorite. From time to time, Vlocity EPC does not properly update the available picklists in product configuration. Remember finding yourself in a situation when you added a new picklist value but it does not show up properly in Vlocity CPQ no matter how hard you reset the platform cache? Luckily, we have a job that will fix exactly that problem with a single mouse click. Kudos to our **Marco Ungania** for developing the remedy and sharing it with EPC on Steroids users.  
 The job will fix the picklists issue and regenerate the _JSONAttribute__c_ field, so that the Vlocity CPQ application has everything to properly visualize products. Don't forget to reset platform caches, though. This is not done automatically.
 
 ![image](https://user-images.githubusercontent.com/46906391/96152733-26825800-0f0d-11eb-8d83-e7bfd0bd346e.png)
