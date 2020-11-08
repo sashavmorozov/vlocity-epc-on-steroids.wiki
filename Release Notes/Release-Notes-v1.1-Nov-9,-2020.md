@@ -13,7 +13,7 @@
 
 # Summary
 
-Yet another update for EPC on Steroids! We got a lot of positive and inspiring feedback, great suggestions and community support in general. We are please to see that lots of you found something valuable in this project. With this release, we picked up some very interesting requests from the feedback and acted on them. We also moved to the latest available Vlocity CMT version (109) to support all development.
+Yet another update for EPC on Steroids! We got a lot of positive and inspiring feedback, great suggestions, and community support in general. We are pleased to see that lots of you found something valuable in this project. With this release, we picked up some very interesting requests from the feedback and acted on them. We also moved to the latest available Vlocity CMT version (109) to support all development.
 
 We keep looking at compatibility with new features of v109 (versioning, relationships, etc.). If you spot something - let us know.
 
@@ -42,7 +42,7 @@ We've seen people still using v0.5 and this is to help you to benefit from new f
 
 ## Job to fix picklist not showing properly in CPQ app  
 
-This is my favourite. From time to time, Vlocity EPC does not properly update the available picklists in product configuration. Remember finding yourself in a situation when you added a new picklist value but it does not show up properly in Vlocity CPQ no matter how hard you reset the platform cache? Luckily, we have a job that will fix exactly that problem with a single mouse click. Kudos to our **Marco Ungania** for developing the remedy and sharing it with EPC on Steroids users.
+This is my favorite. From time to time, Vlocity EPC does not properly update the available picklists in product configuration. Remember finding yourself in a situation when you added a new picklist value but it does not show up properly in Vlocity CPQ no matter how hard you reset the platform cache? Luckily, we have a job that will fix exactly that problem with a single mouse click. Kudos to our **Marco Ungania** for developing the remedy and sharing it with EPC on Steroids users.
 The job will fix the picklists issue and regenerate the _JSONAttribute__c_ field, so that the Vlocity CPQ application has everything to properly visualize products. Don't forget to reset platform caches, though. This is not done automatically.
 
 ![image](https://user-images.githubusercontent.com/46906391/96152733-26825800-0f0d-11eb-8d83-e7bfd0bd346e.png)
@@ -50,7 +50,7 @@ The job will fix the picklists issue and regenerate the _JSONAttribute__c_ field
 
 ## Ability to load Business Accounts and Contacts (non-EPC)  
 
-Remember that EPC on Steroids is really just a data upload tool that understands the data model used by Vlocity EPC? Well, it can also upload non-EPC data with a breeze. With this release, we added the capability to upload business accounts and contacts from the spreadsheet. Comes very handy when creating sample data. This was used to bootstrap data sample for Vlocity Express as well.
+Remember that EPC on Steroids is really just a data upload tool that understands the data model used by Vlocity EPC? Well, it can also upload non-EPC data with a breeze. With this release, we added the capability to upload business accounts and contacts from the spreadsheet. Comes very handy when creating sample data. This was used to bootstrap the data sample for Vlocity Express as well.
 
 Check it out and let us know if you find it useful, so we can plan further improvements
 
@@ -62,7 +62,7 @@ Check it out and let us know if you find it useful, so we can plan further impro
 
 With the latest versions, we noticed that jobs are no longer invoked properly from the EPC on Steroids spreadsheet. That was fixed.
 
-## Price adjustments are not loaded with "Duplicate Results" error
+## Price adjustments are not loaded with the "Duplicate Results" error
 
 Another small one
 
@@ -74,7 +74,7 @@ And a little improvement to fit new Vlocity validation rules
 
 ## Direct attribute assignments loading improvements (allow to override picklist)
 
-In the previous versions, picklist value for an attribute assignment was always taken from the attribute definition. Now you can override picklist on the attribute-assignment level
+In the previous versions, the picklist value for an attribute assignment was always taken from the attribute definition. Now you can override the picklist on the attribute-assignment level
 
 # Documentation
 
