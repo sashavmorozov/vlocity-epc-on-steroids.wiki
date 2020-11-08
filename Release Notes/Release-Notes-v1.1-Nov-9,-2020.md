@@ -57,9 +57,13 @@ The job will fix the picklists issue and regenerate the _JSONAttribute__c_ field
 
 Remember that EPC on Steroids is really just a data upload tool that understands the data model used by Vlocity EPC? Well, it can also upload non-EPC data with a breeze. With this release, we added the capability to upload business accounts and contacts from the spreadsheet. Comes very handy when creating sample data. This was used to bootstrap the data sample for Vlocity Express as well.
 
-Check it out and let us know if you find it useful, so we can plan further improvements
+Check it out and let us know if you find it useful, so we can plan further improvements.
 
-<<PIC>>
+>  
+> When uploading accounts and contacts, data uniqueness rules apply. A process may complete with an error if you are uploading an account that is suspected by Salesforce to be a duplicate. The _standard account duplicate rule_ is described here: https://help.salesforce.com/articleView?id=matching_rules_standard_account_rule.htm&type=5. You can temporarily disable/ease the rule if needed
+>  
+  
+![image](https://user-images.githubusercontent.com/46906391/98464653-ac1fbd80-21c4-11eb-98cc-cdd10af30f9f.png)
 
 # Bug Fixes
 
