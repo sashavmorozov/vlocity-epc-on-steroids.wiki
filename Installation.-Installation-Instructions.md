@@ -220,6 +220,10 @@ All set. The spreadsheet business logic is up and running and the authorization 
 5. Once authorized, you will be redirected to the authorization confirmation page  
 
 ![image](https://user-images.githubusercontent.com/46906391/87884967-6f139d80-ca12-11ea-8191-5a04bf69e3ae.png)
+
+6. If the authorization process is unsuccessful, you will be redirected to the authorization diagnostic page. If you need assistance, share your diagnostic information at #industries-epc-on-steroids  
+
+![image](https://user-images.githubusercontent.com/46906391/130354761-3c7a6e43-de81-4e97-b674-6ca6b18bfb01.png)
    
 
 ## Data Loading Test Run
