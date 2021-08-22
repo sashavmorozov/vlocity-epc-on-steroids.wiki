@@ -124,12 +124,16 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 1. In the menu bar, choose _Tools_ > _Script editor_
 >
 > If you are suggested to enable the new Apps Script runtime powered by Chrome V8, dismiss this pop-up. There is a couple of functions that do not run as expected in the new runtime.
->
+>  
+
+![image](https://user-images.githubusercontent.com/46906391/130354537-10ae29d0-210f-4b53-87f0-914cc9c6cd89.png)  
+
+
 2. Make sure you are using the new Google Script editor. If not - click the _Use new editor_ button in the toolbar. The new editor will look similar to this illustration  
 
 ![image](https://user-images.githubusercontent.com/46906391/130354081-81120287-4052-4f05-b957-99fe80003715.png)
 
-3. In the script editor tool bar, choose _Deploy_ > Test Deployments_  
+3. In the script editor tool bar, choose _Deploy_ > _Test Deployments_  
 
 ![image](https://user-images.githubusercontent.com/46906391/130354106-24847864-10fd-4e60-87b6-b3c1ed99b4e0.png)
 
