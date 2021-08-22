@@ -121,7 +121,23 @@ The _EPC on Steroids_ application uses the OAuth2.0 authorization protocol to al
 **In the Spreadsheet**:  
 For this step, we will need `Consumer Key` and `Customer Secret` values you previously copied to a text editor when configuring a connected application in your Salesforce organization
 
-1. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Configure connection to Salesforce_
+1. In the menu bar, choose _Tools_ > _Script editor_
+>
+> If you are suggested to enable the new Apps Script runtime powered by Chrome V8, dismiss this pop-up. There is a couple of functions that do not run as expected in the new runtime.
+>
+2. Make sure you are using the new Google Script editor. If not - click the _Use new editor_ button in the toolbar. The new editor will look similar to this illustration  
+
+![image](https://user-images.githubusercontent.com/46906391/130354081-81120287-4052-4f05-b957-99fe80003715.png)
+
+3. In the script editor tool bar, choose _Deploy_ > Test Deployments_  
+
+![image](https://user-images.githubusercontent.com/46906391/130354106-24847864-10fd-4e60-87b6-b3c1ed99b4e0.png)
+
+4. Copy the URL of the test deployment and paste it into a notepad. We will need it shortly. You can close the editor now  
+
+![image](https://user-images.githubusercontent.com/46906391/130354169-ef622d2c-e408-4de0-99a1-8aebfa04c8ed.png)
+
+5. Return back to the spreadsheet, then in the menu bar, choose _Catalog Scripts_ > _Security_ > _Configure connection to Salesforce_
 
 >
 > If you are running a script for the first time, you may be asked to authorize the script to run. Follow the wizard's instructions  
@@ -129,22 +145,10 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 
 ![image](https://user-images.githubusercontent.com/46906391/87884217-32917300-ca0d-11ea-8fd7-8ab8dd995610.png)
    
+2. Use the previously generated `Consumer Key` and `Customer Secret` values and URL of the test deployment to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
 
+![image](https://user-images.githubusercontent.com/46906391/130354336-a6fa318f-dbd5-49c7-8577-0a054f8db3e3.png)
 
-2. Use the previously generated `Consumer Key` and `Customer Secret` values to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
-
-![image](https://user-images.githubusercontent.com/46906391/87884247-61a7e480-ca0d-11ea-9732-14aea35680b9.png)
-
-
-3. In the menu bar, choose _Tools_ > _Script editor_
->
-> If you are suggested to enable the new Apps Script runtime powered by Chrome V8, dismiss this pop-up. There is a couple of functions that do not run as expected in the new runtime.
->
-4. In the script editor menu bar, choose _Publish_ > _Deploy as webapp..._ 
-5. Keep the default values in the form and click the `Update` button  
-
-![image](https://user-images.githubusercontent.com/46906391/87884301-f1e62980-ca0d-11ea-9872-50d63cee7073.png)
- 
 
 6. Return to the spreadsheet. You may close the Script editor, we will not need it anymore
 7. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Get Callback URL_  
@@ -159,7 +163,7 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 > If requested, authorize the script to execute, follow the provided instructions
 
 ## Connected Application Configuration
-A _connected application_ artifact is required to enable communication between the _EPC on Steroids_ spreadsheet (an application running on Google Apps Script) and a Salesforce organization. A connected application is included into the repository, so it will be created as a part of the deployment by Vlocity DX. You will need to just add a final touch to the configuration to make sure the connected application is aware of your spreadsheet.
+A _connected application_ artefact is required to enable communication between the _EPC on Steroids_ spreadsheet (an application running on Google Apps Script) and a Salesforce organization. A connected application is included in the repository, so it will be created as a part of the deployment by Vlocity DX. You will need to just add a final touch to the configuration to make sure the connected application is aware of your spreadsheet.
 
 **In Salesforce organization:**
 1. Go to _Setup_ > _Apps_ > _App Manager_
