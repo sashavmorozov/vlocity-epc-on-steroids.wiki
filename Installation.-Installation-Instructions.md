@@ -149,12 +149,11 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 
 ![image](https://user-images.githubusercontent.com/46906391/87884217-32917300-ca0d-11ea-8fd7-8ab8dd995610.png)
    
-2. Use the previously generated `Consumer Key` and `Customer Secret` values and URL of the test deployment to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
+6. Use the previously generated `Consumer Key` and `Customer Secret` values and `URL` of the test deployment to fill the form, choose the type of your Salesforce organization (Production or Sandbox)
 
 ![image](https://user-images.githubusercontent.com/46906391/130354336-a6fa318f-dbd5-49c7-8577-0a054f8db3e3.png)
 
 
-6. Return to the spreadsheet. You may close the Script editor, we will not need it anymore
 7. In the menu bar, choose _Catalog Scripts_ > _Security_ > _Get Callback URL_  
 
 ![image](https://user-images.githubusercontent.com/46906391/87884330-3c67a600-ca0e-11ea-8cea-8a0fb093b43b.png)
@@ -162,7 +161,7 @@ For this step, we will need `Consumer Key` and `Customer Secret` values you prev
 
 8. Copy the returned URL and paste it into a text editor. We will need it a bit later when setting up security settings in Salesforce
 
-> The callback URL may look like https://script.google.com/a/vlocity.com/macros/s/AKfycbwnbqsaGyAm08Z9YR635SZvrrGZw4tps38kvtXwIdPo-CJysTp9o/exec/auth/callback
+> The callback URL may look like https://script.google.com/a/macros/salesforce.com/s/AKfycbzdtP8UEBbrbLWVimq1JC6w1L6KMgXFV5a8hYTLyFXJ/dev/auth/callback
 > 
 > If requested, authorize the script to execute, follow the provided instructions
 
@@ -205,9 +204,6 @@ A _connected application_ artefact is required to enable communication between t
 
 All set. The spreadsheet business logic is up and running and the authorization process should flow smoothly.
 
-> 
-> This installation instruction step will be improved soon
->
 
 ## Authorization Test Run
 1. Open the _EPC on Steroids_ spreadsheet
