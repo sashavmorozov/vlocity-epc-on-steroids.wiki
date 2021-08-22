@@ -26,7 +26,7 @@ Improvements were done to both the spreadsheet template and the back-end. Don't 
 # Installation Instructions
 Google regularly introduce improvements to its Google Script platform but, occasionally, they break some functionality of EPC on Steroids. The new application deployment model is one of such improvements (so we even had to provide a separate workaround document https://salesforce.quip.com/XkleAbh9yjMQ). 
 
-To a certain extent, we found a less hacky approach to address this change on the Google Script platform side. With v1.2, we will try using test deployments and see if it helps to improve the stability of the tool and process. There are some changes to the installation process - take a look!
+🤞 To a certain extent, we found a less hacky approach to address this change on the Google Script platform side. With v1.2, we will try using test deployments and see if it helps to improve the stability of the tool and process. There are some changes to the installation process - take a look!
 
 Get the latest instructions at https://github.com/sashavmorozov/vlocity-epc-on-steroids/wiki/Installation.-Installation-Instructions
 
