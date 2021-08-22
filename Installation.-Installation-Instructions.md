@@ -223,8 +223,14 @@ All set. The spreadsheet business logic is up and running and the authorization 
 
 6. If the authorization process is unsuccessful, you will be redirected to the authorization diagnostic page. If you need assistance, share your diagnostic information at #industries-epc-on-steroids  
 
-![image](https://user-images.githubusercontent.com/46906391/130354761-3c7a6e43-de81-4e97-b674-6ca6b18bfb01.png)
-   
+![image](https://user-images.githubusercontent.com/46906391/130354761-3c7a6e43-de81-4e97-b674-6ca6b18bfb01.png)  
+
+7.  If you see a message like this, you need to wait a little. The changes to the connected app on the Salesforce side didn't take effect yet. 
+
+> 
+> error=invalid_client_id&error_description=client%20identifier%20invalid```  
+>  
+  
 
 ## Data Loading Test Run
 1. Open the _EPC on Steroids_ spreadsheet
