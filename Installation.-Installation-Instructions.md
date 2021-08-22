@@ -228,7 +228,7 @@ All set. The spreadsheet business logic is up and running and the authorization 
 7.  If you see a message like this, you need to wait a little. The changes to the connected app on the Salesforce side didn't take effect yet. 
 
 > 
-> error=invalid_client_id&error_description=client%20identifier%20invalid```  
+> error=invalid_client_id&error_description=client%20identifier%20invalid  
 >  
   
 
