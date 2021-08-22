@@ -229,6 +229,7 @@ All set. The spreadsheet business logic is up and running and the authorization 
 
 > 
 > error=invalid_client_id&error_description=client%20identifier%20invalid  
+> error=redirect_uri_mismatch&error_description=redirect_uri%20must%20match%20configuration  
 >  
   
 
