@@ -1,6 +1,7 @@
 > 1. [Prerequisites](#prerequisites)
 > 2. [Pre-Deployment Steps](#pre-deployment-steps)
-> 3. [Business Logic Deployment](#business-logic-deployment)
+> 3. [Business Logic Deployment (Using Salesforce IDX Workbench)](#business-logic-deployment-using-salesforce-idx-workbench)
+> 3. [Business Logic Deployment (Using Salesforce and Vlocity CLI)](#business-logic-deployment-using-salesforce-and-vlocity-cli)
 > 4. [Making a Copy of the _EPC on Steroids_ Spreadsheet](#making-a-copy-of-the--epc-on-steroids--spreadsheet)
 > 5. [Connecting the EPC on Steroids Spreadsheet and the Target Salesforce Organization](#connecting-the-epc-on-steroids-spreadsheet-and-the-target-salesforce-organization)
 > 6. [Connected Application Configuration](#connected-application-configuration)
@@ -14,7 +15,7 @@ The _EPC on Steroids_ includes two key components:
 2. Business logic residing in Salesforce/Vlocity that allows to create and update Vlocity records
 
 The installation process consists of the following activities:
-1. Installation of artifacts supporting the business logic in Salesforce/Vlocity
+1. Installation of artifacts supporting the business logic in Salesforce/Vlocity (using Salesforce IDX Workbench or CLI)
 2. Making a copy of the _EPC on Steroids_ spreadsheet
 3. Connecting the _EPC on Steroids_ spreadsheet to the Salesforce organization
 
@@ -31,8 +32,18 @@ The installation process consists of the following activities:
 
 
 ## Pre-Deployment Steps
-1. Install _Vlocity DX_ on your local machine. You can use [this link](http://vlocity.s3-website-us-east-1.amazonaws.com/electron/index.html) to get the latest Vlocity DX release distributive
-2. Download the latest available version of the application (zip) from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project. The description of each release includes a link to a corresponding _EPC on Steroids_ Google spreadsheet   
+1. If you deploy using _Salesforce IDX Workbench_ (also known as _Vlocity DX_):
+   - Install _Vlocity DX_ on your local machine. You can use [this link](http://vlocity.s3-website-us-east-1.amazonaws.com/electron/index.html) to get the latest Vlocity DX release distributive
+
+
+2. If you deploy using CLI tools:
+   - Install [Salesforce CLI (also known as Salesforce SFDX)](https://developer.salesforce.com/tools/sfdxcli) on your local machine
+   - Install [Node.js](https://nodejs.org/en/download) on your local machine
+   - Install [Vlocity Build Tool](https://github.com/vlocityinc/vlocity_build#installation-and-update-instructions) on your local machine
+   - For guidance on the installation, you can refer to [this great Getting Started post from Nitendra Shukla](https://medium.com/@sfdc247/getting-started-with-salesforce-vlocity-buildtool-f113c629ec2e)
+
+
+3. Download the latest available version of the application (zip) from the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project. The description of each release includes a link to a corresponding _EPC on Steroids_ Google spreadsheet   
 
 ![image](https://user-images.githubusercontent.com/46906391/87883711-73878880-ca09-11ea-91b0-949d2645175c.png)
 
@@ -40,7 +51,16 @@ The installation process consists of the following activities:
 > Note: The structure and automation scripts in the EPC on Steroids Google spreadsheet may change, so older versions of the spreadsheet may not support certain functions introduced in newer versions EPC on Steroids. Make sure you use compatible versions of the Salesforce-side artifacts (the backend) and the Google Spreadsheet-side artifacts (the frontend)
 >  
 
-## Business Logic Deployment
+## Business Logic Deployment (Using Salesforce IDX Workbench)
+
+Follow the instructions in this chapter if you want to install EPC on Steroids using Salesforce IDX Workbench (previously VlocityDX). If you prefer using a command-line interface, proceed to the next section
+
+>
+> Note: deployment using Salesforce IDX Workbench and Salesforce CLI are alternative ways to deploy EPC on Steroids. They both do exactly the same (i.e. deploy application business logic to your Salesforce org). If you deployed the application business logic using Salesforce IDX Workbench you don't need to deploy it using Salesforce CLI (and vice versa).
+> 
+> Check pre-requisites for deployment using CLI tools in the [Pre-Deployment](#pre-deployment-steps) chapter
+> 
+
 1. Unpack the downloaded application package to a preferred location on your local machine (e.g. desktop)
 2. Configure _Vlocity DX_ to use the selected location as `Source` and your Salesforce organization as `Target`  
 
@@ -85,6 +105,111 @@ Refer to [Typical Installation Issues](https://github.com/sashavmorozov/vlocity-
 
 
 6. This part of the installation is considered complete. If you observed some deployment errors, please refer to the FAQ for typical installation issues
+
+## Business Logic Deployment (Using Salesforce and Vlocity CLI)
+
+
+Follow the instructions in this chapter if you want to install the EPC on Steroids using a command-line (CLI) interface. This includes [Salesforce SFDX](https://developer.salesforce.com/tools/sfdxcli) and [Vlocity Build Tool (VBT)](https://github.com/vlocityinc/vlocity_build). If you prefer using a graphical user interface (with Salesforce IDX Workbench), return to the previous section
+
+>
+> Note: deployment using Salesforce IDX Workbench and Salesforce CLI are alternative ways to deploy EPC on Steroids. They both do exactly the same (i.e. deploy application business logic to your Salesforce org). If you deployed the application business logic using Salesforce IDX Workbench you don't need to deploy it using Salesforce CLI (and vice versa).
+> 
+> Check pre-requisites for deployment using CLI tools in the [Pre-Deployment](#pre-deployment-steps) chapter
+> 
+
+1. Authorize the target org
+Authorize an org where you want to install EPC on Steroids to using a web browser (we will call it the *target org* going forward). This command will open the Salesforce login page where you need to log in to your target org.
+
+```sh
+#when deploying to a production org
+sfdx auth:web:login -r https://login.salesforce.com -a my-target-prod-org
+
+#when deploying to a sandbox org
+sfdx auth:web:login -r https://test.salesforce.com -a my-target-sandbox-org
+
+#when deploying to an org with a custom domain
+sfdx auth:web:login -r https://MyDomainName--SandboxName.sandbox.my.salesforce.com -a my-target-custom-domain-org
+```
+
+Once successfully completed, you will see the confirmation message in your command-line tool. Remember the org alias you put into the authentication command (the part after `-a`)
+```log
+Successfully authorized amorozov@epc-on-steroids.com with org ID 00D7R000009NhzQUAS
+```
+
+
+2. Optional: confirm that the target org is successfully authorized
+You can always reconfirm that the target org has been successfully authorized by running the `sfdx auth:list` command. It will list all previously authorized Salesforce orgs. The `ALIAS` is what we will use to point to a particular authorized org when deploying our application
+
+```log
+sfdx auth:list
+
+
+=== authenticated orgs
+ALIAS                      USERNAME                                         ORG ID              INSTANCE URL                                        AUTH METHOD
+─────────────────────────  ───────────────────────────────────────────────  ──────────────────  ──────────────────────────────────────────────────  ───────────
+my-target-prod-org         amorozov@account.trgt.com                        00D7..............  https://aaaaaaaaaaaaaaaaaaaaa.my.salesforce.com     web
+cmt-account-dev-1          amorozov@account.xxxx.com                        00D7..............  https://xxxxxxxxxxxxxxxxxxxxx.my.salesforce.com     web
+cmt-account-dev-2          amorozov@account.yyyy.com                        00D7..............  https://yyyyyyyyyyyyyyyyyyyyy.my.salesforce.com     web
+cmt-account-dev-3          amorozov@account.zzzz.com                        00D8..............  https://zzzzzzzzzzzzzzzzzzzzz.my.salesforce.com     web
+
+```
+
+2. Deploy Salesforce metadata using Salesforce SFDX
+When deploying with the CLI, we deploy separately Salesforce metadata (custom objects, classes, fields, etc.) and Vlocity metadata (dataraptors, integration procedures, etc.). We start with *Salesforce metadata*. We prepared a special file that lists all the components that must be deployed
+
+```sh
+sfdx force:source:deploy -u my-target-prod-org -x .\deployment_descriptors\sfdx\epc-on-steroids-first-install.xml 
+
+```
+
+The process may take a couple of minutes (and you will see the progress). Once successfully completed, you will see the confirmation message in your command-line tool. If there are deployment errors, you will see them in the CLI tool as well. You will need to resolve the errors before proceeding. 
+
+If you experience difficulties resolving the issues, reach out to epc-on-steroids@vlocity.com
+
+```log
+*** Deploying v46.0 metadata with SOAP API v51.0 connection ***
+Deploy ID: 0Af7R00000aOkD7SAK
+DEPLOY PROGRESS | ████████████████████████████████████████ | 128/128 Components
+
+=== Deployed Source
+...
+
+```
+
+3. Deploy Vlocity metadata using Vlocity Build Tool
+Now, deploy the *Vlocity metadata*. We prepared a special file that lists all the components that must be deployed. This process will deploy all necessary artifacts and activate them where necessary (e.g. integation procedures)
+
+```sh
+vlocity packDeploy "-sfdx.username" my-target-prod-org -job .\deployment_descriptors\vdx\deploy.yaml
+```
+
+If you are unable to start the command due to security exceptions (e.g. `File vlocity.ps1 cannot be loaded because running scripts is disabled on this system`), try running the command as an administrator (or any other user with elevated priveleges). For Windows, you can start the terminal with `Run as administrator` option; for Unix-based operating systems (including macOS), you can use `sudo` command.
+
+The process may take a couple of minutes (and you will see the progress). Once successfully completed, you will see the confirmation message in your command-line tool. If there are deployment errors, you will see them in the CLI tool as well. You will need to resolve the errors before proceeding.
+
+If you experience difficulties resolving the issues, reach out to epc-on-steroids@vlocity.com
+
+```log
+  Vlocity Build v1.17.2
+  Org >> my-target-prod-org
+  Using SFDX >> my-target-prod-org
+  ...
+
+  Finalizing Deployment
+  Salesforce Org >> my-target-prod-org
+  Version Info >> v1.17.2 vlocity_cmt 900.482
+  Current Status >> Deploy
+  Remaining >> 0
+  Success >> 90
+  Error >> 0
+  Elapsed Time >> 0m 32s
+  Migrated 90 items >> Deploying
+  Job Complete >> Deploy 0m 32s
+  Deploy success: 90 Completed
+
+```
+
+The deployment of the business logic is complete 🥳 Next step - connecting your EPC on Steroids spreadsheet
 
 ## Making a Copy of the _EPC on Steroids_ Spreadsheet
 1. Open the latest compatible version of the _EPC on Steroids_ spreadsheet using a preferred browser. Every _EPC on Steroids_ release has a reference to a corresponding spreadsheet artifact. Look for a link in the [Release History](https://github.com/sashavmorozov/vlocity-epc-on-steroids/releases) of the GitHub project   
