@@ -70,6 +70,16 @@ MissingMessageError: Missing message mdapi_deploy:mdDeployCommandCliCheckOnly fo
   at Module._compile ...
 ```
 
+### Strange error about the length of the GlobalKey
+
+An error may look like this `Global Key: data value too large`:
+```
+DataRaptor/EPC on Steroids_Load Specs Attribute Assignments Definitions -- DataPack >> EPC on Steroids_Load Specs Attribute Assignments Definitions -- Error Message -- Global Key: data value too large: EPC on Steroids_Load Specs Attribute Assignments DefinitionsCustoma0h4J000001APGSQA4Item3 (max length=80)
+``` 
+
+This error occurs due to some internal change in the Vlocity managed package and the only way to avoid it is to rename all the dataraptors in EPC on Steroids. This was done in EPC on Steroids v1.3. If you are still experiencing this issue - reach out to epc-on-steroids@vlocity.com
+
+
 ### Anything Else
 
 For all other unusual exceptions - post a question in **#epc-on-steroids** channel in slack or shoot an email to epc-on-steroids@vlocity.com. Share your case and we will help to get through
